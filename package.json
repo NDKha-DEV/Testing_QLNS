@@ -6,7 +6,8 @@
   "main": "src/server.js",
   "scripts": {
     "start": "node src/server.js",
-    "test": "node --test"
+    "test": "node --test",
+    "test:ui": "node e2e/cleanup.js && playwright test"
   },
   "engines": {
     "node": ">=20"
@@ -15,5 +16,8 @@
     "better-sqlite3": "^11.8.1",
     "express": "^5.1.0",
     "multer": "^2.0.2"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1"
   }
 }

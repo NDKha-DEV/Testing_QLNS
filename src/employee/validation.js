@@ -1,13 +1,11 @@
 const MAX_IMAGE_SIZE = 5 * 1024 * 1024;
 const MAX_DOCUMENT_SIZE = 10 * 1024 * 1024;
-const RELATIONSHIPS = new Set(['Bố', 'Mẹ', 'Vợ', 'Chồng', 'Con']);
 
 function isEmpty(value) {
   return value === undefined || value === null || String(value).trim() === '';
 }
 
 function parseDate(value) {
-  // WB: Branch - chỉ nhận ngày đúng định dạng DD/MM/YYYY và ngày lịch hợp lệ.
   if (typeof value !== 'string') {
     return null;
   }
@@ -38,7 +36,6 @@ function dateAtStartOfToday() {
 
 function hasValidAge(birthDate) {
   const today = dateAtStartOfToday();
-  // WB: Def/Use - tuổi được tính rồi dùng làm điều kiện đủ 18.
   let age = today.getUTCFullYear() - birthDate.getUTCFullYear();
   const birthdayNotReached =
     today.getUTCMonth() < birthDate.getUTCMonth() ||
@@ -49,12 +46,11 @@ function hasValidAge(birthDate) {
     age -= 1;
   }
 
-  // WB: Boundary - tuổi hợp lệ từ 18 trở lên.
   return age >= 18;
 }
 
-function hasAllowedAddressCharacters(value) {
-  return /^[\p{L}\p{M}\p{N}\s,.'’/-]+$/u.test(value);
+function hasNoSpecialCharacters(value) {
+  return /^[\p{L}\p{M}\p{N}\s]+$/u.test(value);
 }
 
 function fileFor(files, fieldName) {
@@ -62,7 +58,6 @@ function fileFor(files, fieldName) {
 }
 
 function validateFile(file, fieldName, type, errors) {
-  // WB: Branch - thiếu file là nhánh lỗi required.
   if (!file) {
     errors.push({ field: fieldName, message: 'Không được để trống' });
     return;
@@ -83,7 +78,6 @@ function validateFile(file, fieldName, type, errors) {
     ? (extension === 'png' ? isPng : isJpeg)
     : isPdf;
 
-  // WB: Branch - extension và signature nội dung đều phải hợp lệ.
   if (!allowedExtension || !validContent) {
     errors.push({
       field: fieldName,
@@ -95,7 +89,6 @@ function validateFile(file, fieldName, type, errors) {
   }
 
   const maxSize = isImage ? MAX_IMAGE_SIZE : MAX_DOCUMENT_SIZE;
-  // WB: Boundary - đúng giới hạn cũng bị từ chối vì yêu cầu là nhỏ hơn.
   if (file.size >= maxSize) {
     errors.push({
       field: fieldName,
@@ -107,7 +100,6 @@ function validateFile(file, fieldName, type, errors) {
 }
 
 function validateEmployee(employee, files) {
-  // WB: Def - errors là kết quả validation, được bổ sung theo từng nhánh.
   const errors = [];
   const value = employee || {};
 
@@ -119,26 +111,13 @@ function validateEmployee(employee, files) {
     ['email', 'Email không được để trống.'],
     ['phone', 'Số điện thoại không được để trống.'],
     ['address', 'Không được để trống'],
-    ['nationalId', 'CCCD không được để trống.'],
-    ['bankAccountNumber', 'Số tài khoản không được để trống.'],
-    ['bankName', 'Vui lòng chọn ngân hàng.'],
-    ['partyJoinDate', 'Ngày vào Đảng/Đoàn không được để trống.'],
-    ['partyDetails', 'Chi tiết Đảng/Đoàn không được để trống.'],
-    ['educationLevel', 'Trình độ văn hóa không được để trống.'],
-    ['academicTitle', 'Vui lòng chọn học hàm/học vị.']
+    ['nationalId', 'CCCD không được để trống.']
   ];
 
-  // WB: Loop/Branch - xét lần lượt các trường required.
   for (const [field, message] of requiredFields) {
     if (typeof value[field] !== 'string' || isEmpty(value[field])) {
       errors.push({ field, message });
     }
-  }
-
-  // WB: Branch - giá trị cờ người nước ngoài quyết định luồng validation mở rộng.
-  if (value.isForeignWorker !== undefined &&
-      ![true, false, 0, 1, 'true', 'false'].includes(value.isForeignWorker)) {
-    errors.push({ field: 'isForeignWorker', message: 'Giá trị người lao động nước ngoài không hợp lệ.' });
   }
 
   if (!isEmpty(value.fullName) &&
@@ -155,22 +134,10 @@ function validateEmployee(employee, files) {
   }
 
   const birthDate = parseDate(value.birthDate);
-  // WB: Branch - ngày sinh phải hợp lệ và đủ tuổi tối thiểu.
   if (!isEmpty(value.birthDate) && !birthDate) {
     errors.push({ field: 'birthDate', message: 'Ngày sinh không đúng định dạng DD/MM/YYYY.' });
   } else if (birthDate && !hasValidAge(birthDate)) {
     errors.push({ field: 'birthDate', message: 'Nhân sự phải đủ 18 tuổi.' });
-  }
-
-  for (const field of ['hometown', 'address']) {
-    if (!isEmpty(value[field]) &&
-        (typeof value[field] !== 'string' ||
-          !hasAllowedAddressCharacters(value[field]) || !value[field].trim())) {
-      errors.push({
-        field,
-        message: `${field === 'hometown' ? 'Quê quán' : 'Địa chỉ'} không hợp lệ.`
-      });
-    }
   }
 
   if (!isEmpty(value.email) &&
@@ -192,230 +159,102 @@ function validateEmployee(employee, files) {
     errors.push({ field: 'nationalId', message: 'CCCD phải gồm 12 chữ số.' });
   }
 
-  if (!isEmpty(value.taxCode) &&
-      (typeof value.taxCode !== 'string' || !/^\d{10,13}$/.test(value.taxCode))) {
-    errors.push({
-      field: 'taxCode',
-      message: 'Mã số thuế phải có từ 10 đến 13 chữ số.'
-    });
-  }
-
-  if (!isEmpty(value.socialInsuranceNumber) &&
-      (typeof value.socialInsuranceNumber !== 'string' ||
-        !/^\d{10}$/.test(value.socialInsuranceNumber))) {
-    errors.push({
-      field: 'socialInsuranceNumber',
-      message: 'Số BHXH phải gồm 10 chữ số.'
-    });
-  }
-
-  if (!isEmpty(value.healthInsuranceNumber) &&
-      (typeof value.healthInsuranceNumber !== 'string' ||
-        !/^[a-zA-Z0-9]{15}$/.test(value.healthInsuranceNumber))) {
-    errors.push({
-      field: 'healthInsuranceNumber',
-      message: 'Số BHYT phải gồm 15 ký tự chữ hoặc số.'
-    });
-  }
-
-  if (!isEmpty(value.bankAccountNumber) &&
-      (typeof value.bankAccountNumber !== 'string' ||
-        !/^\d+$/.test(value.bankAccountNumber))) {
-    errors.push({ field: 'bankAccountNumber', message: 'Số tài khoản chỉ được chứa chữ số.' });
-  } else if (!isEmpty(value.bankAccountNumber) &&
-      !/^\d{8,15}$/.test(value.bankAccountNumber)) {
-    errors.push({
-      field: 'bankAccountNumber',
-      message: 'Số tài khoản phải có từ 8 đến 15 chữ số.'
-    });
-  }
-
-  if (isEmpty(value.isForeignWorker)) {
-    value.isForeignWorker = false;
-  }
-  // WB: Use - cờ này chọn nhánh kiểm tra thông tin lao động nước ngoài.
-  const isForeignWorker = value.isForeignWorker === true ||
-    value.isForeignWorker === 1 ||
-    value.isForeignWorker === 'true';
-
-  if (isForeignWorker) {
-    // WB: Loop - kiểm tra required cho từng trường người nước ngoài.
-    for (const [field, label] of [
-      ['passportNumber', 'Số hộ chiếu'],
-      ['workPermitNumber', 'Số giấy phép lao động'],
-      ['visaNumber', 'Số Visa']
-    ]) {
-      if (typeof value[field] !== 'string' || isEmpty(value[field])) {
-        errors.push({ field, message: `${label} không được để trống.` });
-      }
-    }
-
-    if (!isEmpty(value.passportNumber) &&
-        (typeof value.passportNumber !== 'string' ||
-          !/^[\p{L}\p{N}]{6,15}$/u.test(value.passportNumber))) {
-      errors.push({
-        field: 'passportNumber',
-        message: 'Số hộ chiếu phải có từ 6 đến 15 ký tự.'
-      });
-    }
-
-    if (!isEmpty(value.workPermitNumber) &&
-        (typeof value.workPermitNumber !== 'string' ||
-          !/^[\p{L}\p{N}]+$/u.test(value.workPermitNumber))) {
-      errors.push({
-        field: 'workPermitNumber',
-        message: 'Số giấy phép lao động không hợp lệ.'
-      });
-    }
-
-    for (const [field, label] of [
-      ['passportExpiryDate', 'Ngày hết hạn hộ chiếu'],
-      ['visaExpiryDate', 'Ngày hết hạn Visa'],
-      ['workPermitExpiryDate', 'Ngày hết hạn giấy phép lao động']
-    ]) {
-      const expiryDate = parseDate(value[field]);
-      // WB: Boundary - hạn dùng phải lớn hơn ngày hiện tại.
-      if (isEmpty(value[field])) {
-        errors.push({ field, message: `${label} không được để trống.` });
-      } else if (!expiryDate || expiryDate <= dateAtStartOfToday()) {
-        errors.push({
-          field,
-          message: `${label} phải lớn hơn ngày hiện tại.`
-        });
-      }
-    }
-
-    validateFile(fileFor(files, 'workPermitFile'), 'workPermitFile', 'pdf', errors);
-  }
-
   validateFile(fileFor(files, 'portrait'), 'portrait', 'image', errors);
-
-  if (!isEmpty(value.partyJoinDate)) {
-    const partyDate = parseDate(value.partyJoinDate);
-    // WB: Branch - ngày tham gia phải sau ngày sinh và không sau ngày hiện tại.
-    if (!partyDate) {
-      errors.push({
-        field: 'partyJoinDate',
-        message: 'Ngày vào Đảng/Đoàn không đúng định dạng DD/MM/YYYY.'
-      });
-    } else if (birthDate && partyDate <= birthDate) {
-      errors.push({
-        field: 'partyJoinDate',
-        message: 'Ngày vào Đảng/Đoàn phải lớn hơn ngày sinh.'
-      });
-    } else if (partyDate > dateAtStartOfToday()) {
-      errors.push({
-        field: 'partyJoinDate',
-        message: 'Ngày vào Đảng/Đoàn không được lớn hơn ngày hiện tại.'
-      });
-    }
-  }
-
-  const familyMembers = Array.isArray(value.familyMembers) ? value.familyMembers : [];
-  if (value.familyMembers !== undefined && !Array.isArray(value.familyMembers)) {
-    errors.push({ field: 'familyMembers', message: 'Danh sách gia đình không hợp lệ.' });
-  }
-  // WB: Loop - mỗi thành viên gia đình có required, format và enum decisions.
-  familyMembers.forEach((member, index) => {
-    if (!member || typeof member !== 'object' || Array.isArray(member)) {
-      errors.push({
-        field: `familyMembers[${index}]`,
-        message: 'Thông tin người thân không hợp lệ.'
-      });
-      return;
-    }
-    if (isEmpty(member.name)) {
-      errors.push({
-        field: `familyMembers[${index}].name`,
-        message: 'Không được để trống'
-      });
-    } else if (typeof member.name !== 'string' ||
-        !/^[\p{L}\p{M} ]+$/u.test(member.name)) {
-      errors.push({
-        field: `familyMembers[${index}].name`,
-        message: 'Tên người thân chỉ được chứa chữ cái và khoảng trắng.'
-      });
-    }
-    if (typeof member.relationship !== 'string' || isEmpty(member.relationship)) {
-      errors.push({
-        field: `familyMembers[${index}].relationship`,
-        message: 'Quan hệ không được để trống.'
-      });
-    } else if (!RELATIONSHIPS.has(member.relationship)) {
-      errors.push({
-        field: `familyMembers[${index}].relationship`,
-        message: 'Quan hệ không hợp lệ.'
-      });
-    }
-  });
 
   const workHistories = Array.isArray(value.workHistories) ? value.workHistories : [];
   if (value.workHistories !== undefined && !Array.isArray(value.workHistories)) {
     errors.push({ field: 'workHistories', message: 'Quá trình công tác không hợp lệ.' });
   }
-  // WB: Loop/Boundary - kiểm tra ngày bắt đầu <= kết thúc và bắt đầu < hôm nay.
+
   workHistories.forEach((history, index) => {
     const prefix = `workHistories[${index}]`;
     if (!history || typeof history !== 'object' || Array.isArray(history)) {
       errors.push({ field: prefix, message: 'Thông tin quá trình công tác không hợp lệ.' });
       return;
     }
-    const fromDate = parseDate(history.fromDate);
-    const toDate = parseDate(history.toDate);
+
     if (typeof history.workplace !== 'string' || isEmpty(history.workplace)) {
       errors.push({ field: `${prefix}.workplace`, message: 'Nơi công tác không được để trống.' });
     }
-    if (!fromDate) {
-      errors.push({ field: `${prefix}.fromDate`, message: 'Từ ngày không đúng định dạng DD/MM/YYYY.' });
+
+    let fromDate = null;
+    if (isEmpty(history.fromDate)) {
+      errors.push({ field: `${prefix}.fromDate`, message: 'Không được để trống' });
+    } else {
+      fromDate = parseDate(history.fromDate);
+      if (!fromDate) {
+        errors.push({
+          field: `${prefix}.fromDate`,
+          message: 'Từ ngày không đúng định dạng DD/MM/YYYY.'
+        });
+      }
     }
-    if (!toDate) {
-      errors.push({ field: `${prefix}.toDate`, message: 'Đến ngày không đúng định dạng DD/MM/YYYY.' });
+
+    let toDate = null;
+    if (isEmpty(history.toDate)) {
+      errors.push({ field: `${prefix}.toDate`, message: 'Không được để trống' });
+    } else {
+      toDate = parseDate(history.toDate);
+      if (!toDate) {
+        errors.push({
+          field: `${prefix}.toDate`,
+          message: 'Đến ngày không đúng định dạng DD/MM/YYYY.'
+        });
+      }
     }
+
     if (fromDate && toDate && fromDate > toDate) {
       errors.push({
         field: `${prefix}.fromDate`,
         message: 'Từ ngày phải nhỏ hơn hoặc bằng Đến ngày.'
       });
     }
-    if (fromDate && fromDate >= dateAtStartOfToday()) {
+
+    if (toDate && toDate >= dateAtStartOfToday()) {
       errors.push({
-        field: `${prefix}.fromDate`,
-        message: 'Từ ngày phải nhỏ hơn ngày hiện tại.'
+        field: `${prefix}.toDate`,
+        message: 'Đến ngày phải nhỏ hơn ngày hiện tại.'
       });
     }
   });
 
-  for (const [field, section, label] of [
-    ['degrees', 'degrees', 'bằng'],
-    ['certificates', 'certificates', 'chứng chỉ']
-  ]) {
-    const entries = Array.isArray(value[field]) ? value[field] : [];
-    if (value[field] !== undefined && !Array.isArray(value[field])) {
-      errors.push({ field, message: `Danh sách ${label} không hợp lệ.` });
-      continue;
+  const degrees = Array.isArray(value.degrees) ? value.degrees : [];
+  if (value.degrees !== undefined && !Array.isArray(value.degrees)) {
+    errors.push({ field: 'degrees', message: 'Danh sách bằng cấp không hợp lệ.' });
+  }
+
+  degrees.forEach((entry, index) => {
+    const prefix = `degrees[${index}]`;
+    if (!entry || typeof entry !== 'object' || Array.isArray(entry)) {
+      errors.push({ field: prefix, message: 'Thông tin bằng cấp không hợp lệ.' });
+      return;
     }
 
-    // WB: Loop - validation file và trường required cho từng bằng/chứng chỉ.
-    entries.forEach((entry, index) => {
-      const prefix = `${section}[${index}]`;
-      if (!entry || typeof entry !== 'object' || Array.isArray(entry)) {
-        errors.push({ field: prefix, message: `Thông tin ${label} không hợp lệ.` });
-        return;
-      }
-      if (typeof entry.name !== 'string' || isEmpty(entry.name)) {
-        errors.push({ field: `${prefix}.name`, message: 'Không được để trống' });
-      }
-      if (typeof entry.issuer !== 'string' || isEmpty(entry.issuer)) {
-        errors.push({ field: `${prefix}.issuer`, message: 'Nơi cấp không được để trống.' });
-      }
-      validateFile(
-        fileFor(files, `${section}[${index}].file`),
-        `${prefix}.file`,
-        'pdf',
-        errors
-      );
-    });
-  }
+    if (typeof entry.name !== 'string' || isEmpty(entry.name)) {
+      errors.push({ field: `${prefix}.name`, message: 'Không được để trống' });
+    } else if (!hasNoSpecialCharacters(entry.name)) {
+      errors.push({
+        field: `${prefix}.name`,
+        message: 'Tên bằng không được chứa ký tự đặc biệt.'
+      });
+    }
+
+    if (typeof entry.issuer !== 'string' || isEmpty(entry.issuer)) {
+      errors.push({ field: `${prefix}.issuer`, message: 'Nơi cấp không được để trống.' });
+    } else if (!hasNoSpecialCharacters(entry.issuer)) {
+      errors.push({
+        field: `${prefix}.issuer`,
+        message: 'Nơi cấp không được chứa ký tự đặc biệt.'
+      });
+    }
+
+    validateFile(
+      fileFor(files, `${prefix}.file`),
+      `${prefix}.file`,
+      'pdf',
+      errors
+    );
+  });
 
   return errors;
 }

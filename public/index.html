@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QLNS Demo</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#/employees" data-testid="brand-link">QLNS Demo</a>
+    <nav>
+      <a href="#/employees" data-testid="nav-list">Danh sách nhân sự</a>
+      <a href="#/employees/new" data-testid="nav-add">Thêm nhân sự</a>
+      <a href="#/organization-units/new" data-testid="nav-organization-unit">Đơn vị tổ chức</a>
+      <a href="#/salary-coefficients/new" data-testid="nav-salary-coefficient">Hệ số lương</a>
+      <a href="#/user-accounts/new" data-testid="nav-user-account">Tài khoản</a>
+    </nav>
+  </header>
+  <main id="app" data-testid="app-root"></main>
+  <script src="/modules.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

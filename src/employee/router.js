@@ -38,24 +38,6 @@ function findDuplicates(database, employee) {
     }
   }
 
-  if (employee.isForeignWorker === true ||
-      employee.isForeignWorker === 1 ||
-      employee.isForeignWorker === 'true') {
-    for (const [inputField, column, message] of [
-      ['passportNumber', 'passport_number', 'Số hộ chiếu đã tồn tại trong hệ thống.'],
-      ['workPermitNumber', 'work_permit_number', 'Số giấy phép lao động đã tồn tại trong hệ thống.']
-    ]) {
-      if (employee[inputField]) {
-        const existing = database
-          .prepare(`SELECT employee_id FROM employee_foreign_worker WHERE ${column} = ?`)
-          .get(employee[inputField]);
-        if (existing) {
-          duplicates.push({ field: inputField, message });
-        }
-      }
-    }
-  }
-
   return duplicates;
 }
 
@@ -204,9 +186,8 @@ function createEmployeeRouter({ database, uploadsDirectory }) {
         const inserted = database.prepare(`
           INSERT INTO employee (
             full_name, gender, birth_date, hometown, email, phone, address,
-            national_id, tax_code, social_insurance_number,
-            health_insurance_number, is_foreign_worker, portrait_path
-          ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+            national_id, portrait_path
+          ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
         `).run(
           employee.fullName.trim(),
           employee.gender,
@@ -216,12 +197,6 @@ function createEmployeeRouter({ database, uploadsDirectory }) {
           employee.phone.trim(),
           employee.address.trim(),
           employee.nationalId.trim(),
-          employee.taxCode || null,
-          employee.socialInsuranceNumber || null,
-          employee.healthInsuranceNumber || null,
-          employee.isForeignWorker === true ||
-            employee.isForeignWorker === 1 ||
-            employee.isForeignWorker === 'true' ? 1 : 0,
           'pending'
         );
         // WB: Def - SQLite row id tạo employeeId cho mã và quan hệ phụ thuộc.
@@ -236,39 +211,6 @@ function createEmployeeRouter({ database, uploadsDirectory }) {
         database.prepare('UPDATE employee SET portrait_path = ? WHERE id = ?')
           .run(portraitPath, employeeId);
 
-        if (employee.isForeignWorker === true ||
-            employee.isForeignWorker === 1 ||
-            employee.isForeignWorker === 'true') {
-          const workPermit = files.find((file) => file.fieldname === 'workPermitFile');
-          const workPermitPath = saveUpload(
-            workPermit, employeeId, 'workPermit', uploadsDirectory, database, savedPaths
-          );
-          database.prepare(`
-            INSERT INTO employee_foreign_worker (
-              employee_id, passport_number, work_permit_number, visa_number,
-              passport_expiry_date, visa_expiry_date, work_permit_expiry_date,
-              work_permit_file_path
-            ) VALUES (?, ?, ?, ?, ?, ?, ?, ?)
-          `).run(
-            employeeId,
-            employee.passportNumber,
-            employee.workPermitNumber,
-            employee.visaNumber,
-            employee.passportExpiryDate,
-            employee.visaExpiryDate,
-            employee.workPermitExpiryDate,
-            workPermitPath
-          );
-        }
-
-        const insertFamily = database.prepare(`
-          INSERT INTO employee_family (employee_id, name, relationship) VALUES (?, ?, ?)
-        `);
-        // WB: Loop/DB write - lưu từng thành viên gia đình.
-        for (const member of employee.familyMembers || []) {
-          insertFamily.run(employeeId, member.name.trim(), member.relationship);
-        }
-
         const insertWorkHistory = database.prepare(`
           INSERT INTO employee_work_history
             (employee_id, workplace, from_date, to_date)
@@ -281,44 +223,25 @@ function createEmployeeRouter({ database, uploadsDirectory }) {
           );
         }
 
-        database.prepare(`
-          INSERT INTO employee_bank (employee_id, account_number, bank_name)
-          VALUES (?, ?, ?)
-        `).run(employeeId, employee.bankAccountNumber, employee.bankName.trim());
-        database.prepare(`
-          INSERT INTO employee_membership (employee_id, join_date, details)
-          VALUES (?, ?, ?)
-        `).run(employeeId, employee.partyJoinDate, employee.partyDetails.trim());
-        database.prepare(`
-          INSERT INTO employee_education (employee_id, education_level, academic_title)
-          VALUES (?, ?, ?)
-        `).run(employeeId, employee.educationLevel.trim(), employee.academicTitle.trim());
-
-        // WB: Loop - xử lý từng nhóm bằng cấp/chứng chỉ.
-        for (const [section, table, category] of [
-          ['degrees', 'employee_degree', 'degree'],
-          ['certificates', 'employee_certificate', 'certificate']
-        ]) {
-          const insertEntry = database.prepare(`
-            INSERT INTO ${table} (employee_id, name, issuer, file_path)
-            VALUES (?, ?, ?, ?)
-          `);
-          // WB: Loop/DB write - liên kết mỗi bản ghi với file upload tương ứng.
-          (employee[section] || []).forEach((entry, index) => {
-            const file = files.find((item) =>
-              item.fieldname === `${section}[${index}].file`
-            );
-            const filePath = saveUpload(
-              file,
-              employeeId,
-              category,
-              uploadsDirectory,
-              database,
-              savedPaths
-            );
-            insertEntry.run(employeeId, entry.name.trim(), entry.issuer.trim(), filePath);
-          });
-        }
+        const insertDegree = database.prepare(`
+          INSERT INTO employee_degree (employee_id, name, issuer, file_path)
+          VALUES (?, ?, ?, ?)
+        `);
+        // WB: Loop/DB write - liên kết mỗi bản ghi với file upload tương ứng.
+        (employee.degrees || []).forEach((entry, index) => {
+          const file = files.find((item) =>
+            item.fieldname === `degrees[${index}].file`
+          );
+          const filePath = saveUpload(
+            file,
+            employeeId,
+            'degree',
+            uploadsDirectory,
+            database,
+            savedPaths
+          );
+          insertDegree.run(employeeId, entry.name.trim(), entry.issuer.trim(), filePath);
+        });
 
         database.prepare(`
           INSERT INTO employee_history (employee_id, action) VALUES (?, 'CREATE')
