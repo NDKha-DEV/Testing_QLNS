@@ -7,7 +7,10 @@
   "scripts": {
     "start": "node src/server.js",
     "test": "node --test",
-    "test:ui": "node e2e/cleanup.js && playwright test"
+    "test:ui": "node e2e/cleanup.js && playwright test",
+    "test:prototype": "node e2e/cleanup.js && playwright test e2e/organization-unit-prototype.spec.js",
+    "test:organization-unit": "node e2e/cleanup.js && playwright test e2e/organization-unit-prototype.spec.js",
+    "test:employee": "node e2e/cleanup.js && playwright test e2e/employee-72.spec.js"
   },
   "engines": {
     "node": ">=20"

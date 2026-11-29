@@ -1,0 +1,200 @@
+
+> testing-qlns@1.0.0 test:organization-unit
+> node e2e/cleanup.js && playwright test e2e/organization-unit-prototype.spec.js
+
+
+Running 60 tests using 1 worker
+
+  Γ£ô   1 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC01 - T├¬n ─æ╞ín vß╗ï ─æß╗â trß╗æng (1.3s)
+  Γ£ô   2 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC02 - T├¬n ─æ╞ín vß╗ï 1 k├╜ tß╗▒ (746ms)
+  Γ£ô   3 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC03 - T├¬n ─æ╞ín vß╗ï Ph├▓ng Kß╗╣ thuß║¡t (1.1s)
+  Γ£ô   4 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC04 - T├¬n ─æ╞ín vß╗ï ─æ├║ng 100 k├╜ tß╗▒ (857ms)
+  Γ£ô   5 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC05 - T├¬n ─æ╞ín vß╗ï chß╗⌐a k├╜ tß╗▒ xuß╗æng d├▓ng (285ms)
+  Γ£ô   6 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC06 - T├¬n ─æ╞ín vß╗ï 101 k├╜ tß╗▒ (918ms)
+  Γ£ô   7 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC07 - 100 k├╜ tß╗▒ A k├¿m k├╜ tß╗▒ xuß╗æng d├▓ng (174ms)
+  Γ£ô   8 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC08 - T├¬n ─æ╞ín vß╗ï chß╗ë 5 dß║Ñu c├ích (681ms)
+  Γ£ô   9 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC09 - T├¬n ─æ╞ín vß╗ï chß╗ë gß╗ôm dß║Ñu c├ích, tab, xuß╗æng d├▓ng (176ms)
+  Γ£ô  10 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC10 - T├¬n ─æ╞ín vß╗ï 101 dß║Ñu c├ích (846ms)
+  Γ£ô  11 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC11 - 100 dß║Ñu c├ích k├¿m k├╜ tß╗▒ tab (165ms)
+  Γ£ô  12 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC12 - M├ú ─æ╞ín vß╗ï ─æß╗â trß╗æng (948ms)
+  Γ£ô  13 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC13 - M├ú ─æ╞ín vß╗ï 1 k├╜ tß╗▒ ch╞░a tß╗ôn tß║íi (1.2s)
+  Γ£ô  14 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC14 - M├ú ─æ╞ín vß╗ï Phong-KT_01 ch╞░a tß╗ôn tß║íi (1.0s)
+  Γ£ô  15 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC15 - M├ú ─æ╞ín vß╗ï ─æ├║ng 20 k├╜ tß╗▒ ch╞░a tß╗ôn tß║íi (1.0s)
+  Γ£ô  16 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC16 - M├ú ─æ╞ín vß╗ï DV@01 chß╗⌐a k├╜ tß╗▒ @ (751ms)
+  Γ£ô  17 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC17 - M├ú ─æ╞ín vß╗ï DV_001 ─æ├ú tß╗ôn tß║íi (1.1s)
+  Γ£ô  18 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC18 - M├ú ─æ╞ín vß╗ï 21 k├╜ tß╗▒ ch╞░a tß╗ôn tß║íi (1.0s)
+  Γ£ô  19 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC19 - 20 k├╜ tß╗▒ A k├¿m k├╜ tß╗▒ @ (653ms)
+  Γ£ô  20 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC20 - Loß║íi ─æ╞ín vß╗ï Khoa (685ms)
+  Γ£ô  21 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC21 - Loß║íi ─æ╞ín vß╗ï ─æß╗â trß╗æng (629ms)
+  Γ£ô  22 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC22 - Loß║íi ─æ╞ín vß╗ï Trung t├óm gß╗¡i qua API (180ms)
+  Γ£ô  23 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC23 - Loß║íi ─æ╞ín vß╗ï Khoa, Ph├▓ng gß╗¡i qua API (169ms)
+  Γ£ô  24 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC24 - Email ─æß╗â trß╗æng (661ms)
+  Γ£ô  25 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC25 - Email a@b.vn (774ms)
+  Γ£ô  26 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC26 - Email user@gmail.com (811ms)
+  Γ£ô  27 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC27 - Email hß╗úp lß╗ç ─æ├║ng 100 k├╜ tß╗▒ (722ms)
+  Γ£ô  28 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC28 - Email 101 k├╜ tß╗▒ (683ms)
+  Γ£ÿ  29 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC29 - Email a@b.v thiß║┐u cß║Ñu tr├║c t├¬n miß╗ün (5.8s)
+  Γ£ô  30 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC30 - Email usergmail.com thiß║┐u k├╜ tß╗▒ @ (814ms)
+  Γ£ô  31 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC31 - Chuß╗ùi 101 k├╜ tß╗▒ a kh├┤ng c├│ @ (1.0s)
+  Γ£ô  32 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC32 - Email user name@gmail.com chß╗⌐a khoß║úng trß║»ng (5.0s)
+  Γ£ô  33 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC33 - Email 101 k├╜ tß╗▒ c├│ khoß║úng trß║»ng (1.7s)
+  Γ£ô  34 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC34 - Sß╗æ ─æiß╗çn thoß║íi ─æß╗â trß╗æng (865ms)
+  Γ£ô  35 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC35 - Sß╗æ ─æiß╗çn thoß║íi 0912345678 (1.3s)
+  Γ£ô  36 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC36 - Sß╗æ ─æiß╗çn thoß║íi chß╗⌐a chß╗» c├íi a (1.3s)
+  Γ£ô  37 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC37 - Sß╗æ ─æiß╗çn thoß║íi 9 chß╗» sß╗æ (1.4s)
+  Γ£ô  38 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC38 - Sß╗æ ─æiß╗çn thoß║íi 11 chß╗» sß╗æ (893ms)
+  Γ£ô  39 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC39 - 9 k├╜ tß╗▒ c├│ chß╗» c├íi a (821ms)
+  Γ£ô  40 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC40 - Sß╗æ ─æiß╗çn thoß║íi bß║»t ─æß║ºu bß║▒ng 1 (1.0s)
+  Γ£ô  41 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC41 - 10 k├╜ tß╗▒ bß║»t ─æß║ºu 1 v├á chß╗⌐a a (791ms)
+  Γ£ô  42 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC42 - 9 chß╗» sß╗æ bß║»t ─æß║ºu bß║▒ng 1 (1.3s)
+  Γ£ô  43 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC43 - 9 k├╜ tß╗▒ bß║»t ─æß║ºu 1 v├á chß╗⌐a a (1.2s)
+  Γ£ÿ  44 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC44 - Website ─æß╗â trß╗æng (7.1s)
+  Γ£ô  45 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC45 - Website http://a.vn (2.0s)
+  Γ£ô  46 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC46 - Website https://example.com (1.1s)
+  Γ£ô  47 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC47 - Website hß╗úp lß╗ç ─æ├║ng 2048 k├╜ tß╗▒ (1.4s)
+  Γ£ô  48 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC48 - Website 2049 k├╜ tß╗▒ (1.5s)
+  Γ£ÿ  49 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC49 - Website http://a.v thiß║┐u cß║Ñu tr├║c t├¬n miß╗ün (6.1s)
+  Γ£ô  50 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC50 - Website example-website thiß║┐u giao thß╗⌐c (811ms)
+  Γ£ô  51 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC51 - Chuß╗ùi 2049 k├╜ tß╗▒ a sai ─æß╗ïnh dß║íng URL (694ms)
+  Γ£ô  52 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC52 - Website chß╗ë 5 dß║Ñu c├ích (736ms)
+  Γ£ô  53 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC53 - Website 2049 dß║Ñu c├ích (727ms)
+  Γ£ô  54 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC54 - ─Éß╗ïa chß╗ë ─æß╗â trß╗æng (750ms)
+  Γ£ô  55 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC55 - ─Éß╗ïa chß╗ë A (824ms)
+  Γ£ô  56 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC56 - ─Éß╗ïa chß╗ë Sß╗æ 12, Phß╗æ Huß║┐, H├á Nß╗Öi (785ms)
+  Γ£ô  57 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC57 - ─Éß╗ïa chß╗ë ─æ├║ng 200 k├╜ tß╗▒ (710ms)
+  Γ£ô  58 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC58 - ─Éß╗ïa chß╗ë 201 k├╜ tß╗▒ (944ms)
+  Γ£ô  59 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC59 - ─Éß╗ïa chß╗ë chß╗ë 5 dß║Ñu c├ích (676ms)
+  Γ£ô  60 e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC60 - ─Éß╗ïa chß╗ë 201 dß║Ñu c├ích (783ms)
+
+
+  1) e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC29 - Email a@b.v thiß║┐u cß║Ñu tr├║c t├¬n miß╗ün ΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator:  getByTestId('validation-error')
+    Expected: visible
+    Received: hidden
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toBeVisible" getByTestId('validation-error') with timeout 5000ms
+      - waiting for getByTestId('validation-error')
+        14 ├ù locator resolved to <div class="alert error hidden" data-testid="validation-error"></div>
+           - unexpected value "hidden"
+
+
+       at helpers\organization-unit.helper.js:74
+
+      72 | async function submitAndExpectValidationError(page, testCase) {
+      73 |   await page.getByTestId('submit-button').click();
+    > 74 |   await expect(page.getByTestId('validation-error')).toBeVisible();
+         |                                                      ^
+      75 |   const actualText = await page.getByTestId(`error-${testCase.expected.field}`).textContent();
+      76 |   expectExactMessage(actualText, testCase.expected, `${testCase.id} - ${testCase.description}`);
+      77 |   await expect(page.getByTestId('api-error')).toBeHidden();
+        at submitAndExpectValidationError (E:\Testing_QLNS\e2e\helpers\organization-unit.helper.js:74:54)
+        at E:\Testing_QLNS\e2e\organization-unit-prototype.spec.js:67:5
+
+    attachment #1: screenshot (image/png) ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    test-results\organization-unit-prototyp-b94d1-b-v-thiß║┐u-cß║Ñu-tr├║c-t├¬n-miß╗ün\test-failed-1.png
+    ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+    Error Context: test-results\organization-unit-prototyp-b94d1-b-v-thiß║┐u-cß║Ñu-tr├║c-t├¬n-miß╗ün\error-context.md
+
+    attachment #3: trace (application/zip) ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    test-results\organization-unit-prototyp-b94d1-b-v-thiß║┐u-cß║Ñu-tr├║c-t├¬n-miß╗ün\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\organization-unit-prototyp-b94d1-b-v-thiß║┐u-cß║Ñu-tr├║c-t├¬n-miß╗ün\trace.zip
+
+    ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+  2) e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC44 - Website ─æß╗â trß╗æng ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator:  getByTestId('success-message')
+    Expected: visible
+    Received: hidden
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toBeVisible" getByTestId('success-message') with timeout 5000ms
+      - waiting for getByTestId('success-message')
+        13 ├ù locator resolved to <div class="alert success hidden" data-testid="success-message"></div>
+           - unexpected value "hidden"
+
+
+       at helpers\organization-unit.helper.js:117
+
+      115 | async function submitAndExpectSuccess(page, unit) {
+      116 |   await page.getByTestId('submit-button').click();
+    > 117 |   await expect(page.getByTestId('success-message')).toBeVisible();
+          |                                                     ^
+      118 |   await expect(page.getByTestId('success-message').locator('strong'))
+      119 |     .toHaveText('Tß║ío ─æ╞ín vß╗ï th├ánh c├┤ng');
+      120 |   await expect(page.getByTestId('created-unit-code')).toHaveText(unit.unitCode);
+        at submitAndExpectSuccess (E:\Testing_QLNS\e2e\helpers\organization-unit.helper.js:117:53)
+        at E:\Testing_QLNS\e2e\organization-unit-prototype.spec.js:60:7
+
+    attachment #1: screenshot (image/png) ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    test-results\organization-unit-prototype-TC44---Website-─æß╗â-trß╗æng\test-failed-1.png
+    ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+    Error Context: test-results\organization-unit-prototype-TC44---Website-─æß╗â-trß╗æng\error-context.md
+
+    attachment #3: trace (application/zip) ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    test-results\organization-unit-prototype-TC44---Website-─æß╗â-trß╗æng\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\organization-unit-prototype-TC44---Website-─æß╗â-trß╗æng\trace.zip
+
+    ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+  3) e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC49 - Website http://a.v thiß║┐u cß║Ñu tr├║c t├¬n miß╗ün 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator:  getByTestId('validation-error')
+    Expected: visible
+    Received: hidden
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toBeVisible" getByTestId('validation-error') with timeout 5000ms
+      - waiting for getByTestId('validation-error')
+        14 ├ù locator resolved to <div class="alert error hidden" data-testid="validation-error"></div>
+           - unexpected value "hidden"
+
+
+       at helpers\organization-unit.helper.js:74
+
+      72 | async function submitAndExpectValidationError(page, testCase) {
+      73 |   await page.getByTestId('submit-button').click();
+    > 74 |   await expect(page.getByTestId('validation-error')).toBeVisible();
+         |                                                      ^
+      75 |   const actualText = await page.getByTestId(`error-${testCase.expected.field}`).textContent();
+      76 |   expectExactMessage(actualText, testCase.expected, `${testCase.id} - ${testCase.description}`);
+      77 |   await expect(page.getByTestId('api-error')).toBeHidden();
+        at submitAndExpectValidationError (E:\Testing_QLNS\e2e\helpers\organization-unit.helper.js:74:54)
+        at E:\Testing_QLNS\e2e\organization-unit-prototype.spec.js:67:5
+
+    attachment #1: screenshot (image/png) ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    test-results\organization-unit-prototyp-8ca8c-a-v-thiß║┐u-cß║Ñu-tr├║c-t├¬n-miß╗ün\test-failed-1.png
+    ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+    Error Context: test-results\organization-unit-prototyp-8ca8c-a-v-thiß║┐u-cß║Ñu-tr├║c-t├¬n-miß╗ün\error-context.md
+
+    attachment #3: trace (application/zip) ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    test-results\organization-unit-prototyp-8ca8c-a-v-thiß║┐u-cß║Ñu-tr├║c-t├¬n-miß╗ün\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\organization-unit-prototyp-8ca8c-a-v-thiß║┐u-cß║Ñu-tr├║c-t├¬n-miß╗ün\trace.zip
+
+    ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+  3 failed
+    e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC29 - Email a@b.v thiß║┐u cß║Ñu tr├║c t├¬n miß╗ün ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC44 - Website ─æß╗â trß╗æng ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    e2e\organization-unit-prototype.spec.js:30:3 ΓÇ║ TC49 - Website http://a.v thiß║┐u cß║Ñu tr├║c t├¬n miß╗ün 
+  57 passed (1.4m)

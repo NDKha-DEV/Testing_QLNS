@@ -16,8 +16,11 @@ module.exports = defineConfig({
   retries: 0,
   timeout: 30000,
   expect: { timeout: 5000 },
-  reporter: 'list',
-  outputDir: path.join(testDirectory, 'test-results'),
+  reporter: [
+    ['list'],
+    ['html', { outputFolder: path.join(__dirname, 'playwright-report'), open: 'never' }]
+  ],
+  outputDir: path.join(__dirname, 'test-results'),
   globalTeardown: require.resolve('./e2e/global-teardown.js'),
   use: {
     baseURL,

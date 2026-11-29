@@ -1,0 +1,6 @@
+
+> testing-qlns@1.0.0 test:organization-unit
+> node e2e/cleanup.js && playwright test e2e/organization-unit-prototype.spec.js TC05|TC07|TC09|TC11
+
+'TC07' is not recognized as an internal or external command,
+operable program or batch file.

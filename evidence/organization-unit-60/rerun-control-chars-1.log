@@ -1,0 +1,120 @@
+
+Running 3 tests using 1 worker
+
+  Γ£ÿ  1 e2e\organization-unit-prototype.spec.js:23:3 ΓÇ║ TC05 - T├¬n ─æ╞ín vß╗ï chß╗⌐a k├╜ tß╗▒ xuß╗æng d├▓ng (877ms)
+  Γ£ÿ  2 e2e\organization-unit-prototype.spec.js:23:3 ΓÇ║ TC07 - 100 k├╜ tß╗▒ A k├¿m k├╜ tß╗▒ xuß╗æng d├▓ng (481ms)
+  Γ£ÿ  3 e2e\organization-unit-prototype.spec.js:23:3 ΓÇ║ TC09 - T├¬n ─æ╞ín vß╗ï chß╗ë gß╗ôm dß║Ñu c├ích, tab, xuß╗æng d├▓ng (411ms)
+
+
+  1) e2e\organization-unit-prototype.spec.js:23:3 ΓÇ║ TC05 - T├¬n ─æ╞ín vß╗ï chß╗⌐a k├╜ tß╗▒ xuß╗æng d├▓ng ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+    Error: TC05 - T├¬n ─æ╞ín vß╗ï chß╗⌐a k├╜ tß╗▒ xuß╗æng d├▓ng | Expected: Kh├┤ng hß╗úp lß╗ç ΓÇö B├ío lß╗ùi chß╗⌐a k├╜ tß╗▒ ─æiß╗üu khiß╗ân | Aspect: controlChar | Actual: "Th├┤ng tin kh├┤ng ─æ├║ng ─æß╗ïnh dß║íng | Th├┤ng tin kh├┤ng ─æ├║ng ─æß╗ïnh dß║íng"
+
+    expect(received).toMatch(expected)
+
+    Expected pattern: /k├╜ tß╗▒ ─æiß╗üu khiß╗ân/i
+    Received string:  "Th├┤ng tin kh├┤ng ─æ├║ng ─æß╗ïnh dß║íng | Th├┤ng tin kh├┤ng ─æ├║ng ─æß╗ïnh dß║íng"
+
+       at helpers\organization-unit.helper.js:69
+
+      67 |       text,
+      68 |       `${label} | Expected: ${expected.message} | Aspect: ${aspect} | Actual: "${text}"`
+    > 69 |     ).toMatch(pattern);
+         |       ^
+      70 |   }
+      71 | }
+      72 |
+        at expectAspectMessages (E:\Testing_QLNS\e2e\helpers\organization-unit.helper.js:69:7)
+        at expectApiValidationError (E:\Testing_QLNS\e2e\helpers\organization-unit.helper.js:116:3)
+        at E:\Testing_QLNS\e2e\organization-unit-prototype.spec.js:39:7
+
+    attachment #1: screenshot (image/png) ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    test-results\organization-unit-prototyp-dbbb3-╞ín-vß╗ï-chß╗⌐a-k├╜-tß╗▒-xuß╗æng-d├▓ng\test-failed-1.png
+    ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+    Error Context: test-results\organization-unit-prototyp-dbbb3-╞ín-vß╗ï-chß╗⌐a-k├╜-tß╗▒-xuß╗æng-d├▓ng\error-context.md
+
+    attachment #3: trace (application/zip) ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    test-results\organization-unit-prototyp-dbbb3-╞ín-vß╗ï-chß╗⌐a-k├╜-tß╗▒-xuß╗æng-d├▓ng\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\organization-unit-prototyp-dbbb3-╞ín-vß╗ï-chß╗⌐a-k├╜-tß╗▒-xuß╗æng-d├▓ng\trace.zip
+
+    ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+  2) e2e\organization-unit-prototype.spec.js:23:3 ΓÇ║ TC07 - 100 k├╜ tß╗▒ A k├¿m k├╜ tß╗▒ xuß╗æng d├▓ng ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+    Error: TC07 - 100 k├╜ tß╗▒ A k├¿m k├╜ tß╗▒ xuß╗æng d├▓ng | Expected: Kh├┤ng hß╗úp lß╗ç ΓÇö B├ío lß╗ùi v╞░ß╗út qu├í 100 k├╜ tß╗▒ v├á chß╗⌐a k├╜ tß╗▒ ─æiß╗üu khiß╗ân | Aspect: tooLong100 | Actual: "Th├┤ng tin kh├┤ng ─æ├║ng ─æß╗ïnh dß║íng | Th├┤ng tin kh├┤ng ─æ├║ng ─æß╗ïnh dß║íng"
+
+    expect(received).toMatch(expected)
+
+    Expected pattern: /v╞░ß╗út qu├í 100 k├╜ tß╗▒/i
+    Received string:  "Th├┤ng tin kh├┤ng ─æ├║ng ─æß╗ïnh dß║íng | Th├┤ng tin kh├┤ng ─æ├║ng ─æß╗ïnh dß║íng"
+
+       at helpers\organization-unit.helper.js:69
+
+      67 |       text,
+      68 |       `${label} | Expected: ${expected.message} | Aspect: ${aspect} | Actual: "${text}"`
+    > 69 |     ).toMatch(pattern);
+         |       ^
+      70 |   }
+      71 | }
+      72 |
+        at expectAspectMessages (E:\Testing_QLNS\e2e\helpers\organization-unit.helper.js:69:7)
+        at expectApiValidationError (E:\Testing_QLNS\e2e\helpers\organization-unit.helper.js:116:3)
+        at E:\Testing_QLNS\e2e\organization-unit-prototype.spec.js:39:7
+
+    attachment #1: screenshot (image/png) ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    test-results\organization-unit-prototyp-9c585-├╜-tß╗▒-A-k├¿m-k├╜-tß╗▒-xuß╗æng-d├▓ng\test-failed-1.png
+    ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+    Error Context: test-results\organization-unit-prototyp-9c585-├╜-tß╗▒-A-k├¿m-k├╜-tß╗▒-xuß╗æng-d├▓ng\error-context.md
+
+    attachment #3: trace (application/zip) ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    test-results\organization-unit-prototyp-9c585-├╜-tß╗▒-A-k├¿m-k├╜-tß╗▒-xuß╗æng-d├▓ng\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\organization-unit-prototyp-9c585-├╜-tß╗▒-A-k├¿m-k├╜-tß╗▒-xuß╗æng-d├▓ng\trace.zip
+
+    ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+  3) e2e\organization-unit-prototype.spec.js:23:3 ΓÇ║ TC09 - T├¬n ─æ╞ín vß╗ï chß╗ë gß╗ôm dß║Ñu c├ích, tab, xuß╗æng d├▓ng 
+
+    Error: TC09 - T├¬n ─æ╞ín vß╗ï chß╗ë gß╗ôm dß║Ñu c├ích, tab, xuß╗æng d├▓ng | Expected: Kh├┤ng hß╗úp lß╗ç ΓÇö B├ío lß╗ùi chß╗ë chß╗⌐a khoß║úng trß║»ng v├á chß╗⌐a k├╜ tß╗▒ ─æiß╗üu khiß╗ân | Aspect: whitespace | Actual: "Vui l├▓ng nhß║¡p t├¬n ─æ╞ín vß╗ï | Vui l├▓ng nhß║¡p t├¬n ─æ╞ín vß╗ï"
+
+    expect(received).toMatch(expected)
+
+    Expected pattern: /chß╗ë (?:chß╗⌐a|gß╗ôm) khoß║úng trß║»ng|kh├┤ng ─æ╞░ß╗úc chß╗ë chß╗⌐a khoß║úng trß║»ng/i
+    Received string:  "Vui l├▓ng nhß║¡p t├¬n ─æ╞ín vß╗ï | Vui l├▓ng nhß║¡p t├¬n ─æ╞ín vß╗ï"
+
+       at helpers\organization-unit.helper.js:69
+
+      67 |       text,
+      68 |       `${label} | Expected: ${expected.message} | Aspect: ${aspect} | Actual: "${text}"`
+    > 69 |     ).toMatch(pattern);
+         |       ^
+      70 |   }
+      71 | }
+      72 |
+        at expectAspectMessages (E:\Testing_QLNS\e2e\helpers\organization-unit.helper.js:69:7)
+        at expectApiValidationError (E:\Testing_QLNS\e2e\helpers\organization-unit.helper.js:116:3)
+        at E:\Testing_QLNS\e2e\organization-unit-prototype.spec.js:39:7
+
+    attachment #1: screenshot (image/png) ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    test-results\organization-unit-prototyp-9a9a7-gß╗ôm-dß║Ñu-c├ích-tab-xuß╗æng-d├▓ng\test-failed-1.png
+    ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+    Error Context: test-results\organization-unit-prototyp-9a9a7-gß╗ôm-dß║Ñu-c├ích-tab-xuß╗æng-d├▓ng\error-context.md
+
+    attachment #3: trace (application/zip) ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    test-results\organization-unit-prototyp-9a9a7-gß╗ôm-dß║Ñu-c├ích-tab-xuß╗æng-d├▓ng\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\organization-unit-prototyp-9a9a7-gß╗ôm-dß║Ñu-c├ích-tab-xuß╗æng-d├▓ng\trace.zip
+
+    ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+  3 failed
+    e2e\organization-unit-prototype.spec.js:23:3 ΓÇ║ TC05 - T├¬n ─æ╞ín vß╗ï chß╗⌐a k├╜ tß╗▒ xuß╗æng d├▓ng ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    e2e\organization-unit-prototype.spec.js:23:3 ΓÇ║ TC07 - 100 k├╜ tß╗▒ A k├¿m k├╜ tß╗▒ xuß╗æng d├▓ng ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    e2e\organization-unit-prototype.spec.js:23:3 ΓÇ║ TC09 - T├¬n ─æ╞ín vß╗ï chß╗ë gß╗ôm dß║Ñu c├ích, tab, xuß╗æng d├▓ng 

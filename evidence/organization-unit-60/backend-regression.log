@@ -1,0 +1,320 @@
+
+> testing-qlns@1.0.0 test
+> node --test
+
+TAP version 13
+# Subtest: accepts the baseline payload and ignores fields outside the use case
+ok 1 - accepts the baseline payload and ignores fields outside the use case
+  ---
+  duration_ms: 14.9621
+  type: 'test'
+  ...
+# Subtest: parseDate rejects impossible calendar dates
+ok 2 - parseDate rejects impossible calendar dates
+  ---
+  duration_ms: 0.9906
+  type: 'test'
+  ...
+# Subtest: validates required personal fields and their formats
+ok 3 - validates required personal fields and their formats
+  ---
+  duration_ms: 8.4253
+  type: 'test'
+  ...
+# Subtest: accepts a person exactly 18 years old today
+ok 4 - accepts a person exactly 18 years old today
+  ---
+  duration_ms: 0.3479
+  type: 'test'
+  ...
+# Subtest: validates portrait presence, format and size boundary
+ok 5 - validates portrait presence, format and size boundary
+  ---
+  duration_ms: 1.0173
+  type: 'test'
+  ...
+# Subtest: validates work history fields and date order
+ok 6 - validates work history fields and date order
+  ---
+  duration_ms: 0.7227
+  type: 'test'
+  ...
+# Subtest: validates degree fields, PDF uploads and size boundary
+ok 7 - validates degree fields, PDF uploads and size boundary
+  ---
+  duration_ms: 2.4403
+  type: 'test'
+  ...
+# Subtest: creates an employee with generated code, defaults and baseline-only records
+ok 8 - creates an employee with generated code, defaults and baseline-only records
+  ---
+  duration_ms: 800.513
+  type: 'test'
+  ...
+# Subtest: returns validation errors and does not save invalid employees
+ok 9 - returns validation errors and does not save invalid employees
+  ---
+  duration_ms: 460.0159
+  type: 'test'
+  ...
+# Subtest: rejects duplicate email, phone and CCCD
+ok 10 - rejects duplicate email, phone and CCCD
+  ---
+  duration_ms: 706.9858
+  type: 'test'
+  ...
+# Subtest: enforces the portrait size boundary through the API
+ok 11 - enforces the portrait size boundary through the API
+  ---
+  duration_ms: 969.3889
+  type: 'test'
+  ...
+# Subtest: enforces the degree PDF size boundary through the API
+ok 12 - enforces the degree PDF size boundary through the API
+  ---
+  duration_ms: 983.4601
+  type: 'test'
+  ...
+# Subtest: enforces work history date rules through the API
+ok 13 - enforces work history date rules through the API
+  ---
+  duration_ms: 592.8552
+  type: 'test'
+  ...
+# Subtest: TC01-TC08: creates, persists, links parent, defaults status, and permits optional fields
+ok 14 - TC01-TC08: creates, persists, links parent, defaults status, and permits optional fields
+  ---
+  duration_ms: 1065.3668
+  type: 'test'
+  ...
+# Subtest: TC09-TC15: validates unit name required, whitespace, control characters, and boundaries
+ok 15 - TC09-TC15: validates unit name required, whitespace, control characters, and boundaries
+  ---
+  duration_ms: 5.386
+  type: 'test'
+  ...
+# Subtest: TC16-TC29: validates unit code format, uniqueness, and length boundaries
+ok 16 - TC16-TC29: validates unit code format, uniqueness, and length boundaries
+  ---
+  duration_ms: 534.7198
+  type: 'test'
+  ...
+# Subtest: TC18 and TC30-TC35: enforces unique codes and allowed unit types
+ok 17 - TC18 and TC30-TC35: enforces unique codes and allowed unit types
+  ---
+  duration_ms: 560.8223
+  type: 'test'
+  ...
+# Subtest: TC36-TC51: validates email format, required state, spaces, and length boundaries
+ok 18 - TC36-TC51: validates email format, required state, spaces, and length boundaries
+  ---
+  duration_ms: 0.9488
+  type: 'test'
+  ...
+# Subtest: TC52-TC63: validates phone required state, prefix, characters, and length
+ok 19 - TC52-TC63: validates phone required state, prefix, characters, and length
+  ---
+  duration_ms: 0.7503
+  type: 'test'
+  ...
+# Subtest: TC64-TC76: validates optional website, HTTP(S), whitespace, and length boundaries
+ok 20 - TC64-TC76: validates optional website, HTTP(S), whitespace, and length boundaries
+  ---
+  duration_ms: 0.6313
+  type: 'test'
+  ...
+# Subtest: TC77-TC84: validates optional address, whitespace, and length boundaries
+ok 21 - TC77-TC84: validates optional address, whitespace, and length boundaries
+  ---
+  duration_ms: 0.3291
+  type: 'test'
+  ...
+# Subtest: TC85-TC95: validates combined save decisions and reports all simultaneous errors
+ok 22 - TC85-TC95: validates combined save decisions and reports all simultaneous errors
+  ---
+  duration_ms: 509.1174
+  type: 'test'
+  ...
+# Subtest: TC97-TC104: API has no draft writes; invalid submit and absent cancel/close requests leave no rows
+ok 23 - TC97-TC104: API has no draft writes; invalid submit and absent cancel/close requests leave no rows
+  ---
+  duration_ms: 742.2246
+  type: 'test'
+  ...
+# Subtest: TC105: repeated valid save creates one unit and rejects the duplicate
+ok 24 - TC105: repeated valid save creates one unit and rejects the duplicate
+  ---
+  duration_ms: 556.3737
+  type: 'test'
+  ...
+# Subtest: ADD_S01: creates and persists a valid salary coefficient
+ok 25 - ADD_S01: creates and persists a valid salary coefficient
+  ---
+  duration_ms: 894.2072
+  type: 'test'
+  ...
+# Subtest: ADD_S02: all required values blank reports every required field and does not save
+ok 26 - ADD_S02: all required values blank reports every required field and does not save
+  ---
+  duration_ms: 510.6774
+  type: 'test'
+  ...
+# Subtest: ADD_S03: duplicate coefficient code is rejected without another row
+ok 27 - ADD_S03: duplicate coefficient code is rejected without another row
+  ---
+  duration_ms: 510.5728
+  type: 'test'
+  ...
+# Subtest: ADD_S04: missing civil-servant rank returns its specified error
+ok 28 - ADD_S04: missing civil-servant rank returns its specified error
+  ---
+  duration_ms: 629.2534
+  type: 'test'
+  ...
+# Subtest: ADD_S05: missing salary step returns its specified error
+ok 29 - ADD_S05: missing salary step returns its specified error
+  ---
+  duration_ms: 677.3365
+  type: 'test'
+  ...
+# Subtest: ADD_S06: fractional salary step is rejected
+ok 30 - ADD_S06: fractional salary step is rejected
+  ---
+  duration_ms: 486.3526
+  type: 'test'
+  ...
+# Subtest: ADD_S07: textual salary step is rejected
+ok 31 - ADD_S07: textual salary step is rejected
+  ---
+  duration_ms: 498.4698
+  type: 'test'
+  ...
+# Subtest: ADD_S08: same rank and step cannot be created twice
+ok 32 - ADD_S08: same rank and step cannot be created twice
+  ---
+  duration_ms: 525.4625
+  type: 'test'
+  ...
+# Subtest: ADD_S09: same salary step in a different rank is allowed
+ok 33 - ADD_S09: same salary step in a different rank is allowed
+  ---
+  duration_ms: 522.671
+  type: 'test'
+  ...
+# Subtest: ADD_S10: zero coefficient is rejected
+ok 34 - ADD_S10: zero coefficient is rejected
+  ---
+  duration_ms: 536.8716
+  type: 'test'
+  ...
+# Subtest: ADD_S11: negative coefficient is rejected
+ok 35 - ADD_S11: negative coefficient is rejected
+  ---
+  duration_ms: 416.9084
+  type: 'test'
+  ...
+# Subtest: ADD_S12: positive coefficient 0.01 is accepted and persisted
+ok 36 - ADD_S12: positive coefficient 0.01 is accepted and persisted
+  ---
+  duration_ms: 410.9983
+  type: 'test'
+  ...
+# Subtest: ADD_S13: nonnumeric coefficient is rejected
+ok 37 - ADD_S13: nonnumeric coefficient is rejected
+  ---
+  duration_ms: 399.4509
+  type: 'test'
+  ...
+# Subtest: ADD_S14: not submitting the create request leaves the catalog unchanged
+ok 38 - ADD_S14: not submitting the create request leaves the catalog unchanged
+  ---
+  duration_ms: 400.6926
+  type: 'test'
+  ...
+# Subtest: ADD_U01: creates account, links employee, and defaults username/password to employee code
+ok 39 - ADD_U01: creates account, links employee, and defaults username/password to employee code
+  ---
+  duration_ms: 611.4923
+  type: 'test'
+  ...
+# Subtest: ADD_U02: all fields blank returns each required error and creates no account
+ok 40 - ADD_U02: all fields blank returns each required error and creates no account
+  ---
+  duration_ms: 441.5541
+  type: 'test'
+  ...
+# Subtest: ADD_U03: blank email returns the specified message and does not save
+ok 41 - ADD_U03: blank email returns the specified message and does not save
+  ---
+  duration_ms: 455.3139
+  type: 'test'
+  ...
+# Subtest: ADD_U04: rejects invalid email format without saving
+ok 42 - ADD_U04: rejects invalid email format without saving
+  ---
+  duration_ms: 461.4615
+  type: 'test'
+  ...
+# Subtest: ADD_U05: rejects invalid email format without saving
+ok 43 - ADD_U05: rejects invalid email format without saving
+  ---
+  duration_ms: 343.0363
+  type: 'test'
+  ...
+# Subtest: ADD_U06: rejects invalid email format without saving
+ok 44 - ADD_U06: rejects invalid email format without saving
+  ---
+  duration_ms: 338.3155
+  type: 'test'
+  ...
+# Subtest: ADD_U07: missing employee profile returns the specified message and does not save
+ok 45 - ADD_U07: missing employee profile returns the specified message and does not save
+  ---
+  duration_ms: 343.056
+  type: 'test'
+  ...
+# Subtest: rejects an employee code that does not exist in the shared employee table
+ok 46 - rejects an employee code that does not exist in the shared employee table
+  ---
+  duration_ms: 285.6396
+  type: 'test'
+  ...
+# Subtest: ADD_U08: rejects second account for employee with a linked account
+ok 47 - ADD_U08: rejects second account for employee with a linked account
+  ---
+  duration_ms: 832.6521
+  type: 'test'
+  ...
+# Subtest: ADD_U09: blank role returns the specified message and does not save
+ok 48 - ADD_U09: blank role returns the specified message and does not save
+  ---
+  duration_ms: 552.2281
+  type: 'test'
+  ...
+# Subtest: ADD_U10: accepts role Quß║ún trß╗ï vi├¬n
+ok 49 - ADD_U10: accepts role Quß║ún trß╗ï vi├¬n
+  ---
+  duration_ms: 621.8413
+  type: 'test'
+  ...
+# Subtest: ADD_U11: accepts role Nh├ón sß╗▒ ph├▓ng TCCB
+ok 50 - ADD_U11: accepts role Nh├ón sß╗▒ ph├▓ng TCCB
+  ---
+  duration_ms: 394.0722
+  type: 'test'
+  ...
+# Subtest: ADD_U12: not submitting account creation leaves database unchanged
+ok 51 - ADD_U12: not submitting account creation leaves database unchanged
+  ---
+  duration_ms: 403.963
+  type: 'test'
+  ...
+1..51
+# tests 51
+# suites 0
+# pass 51
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 14133.3153

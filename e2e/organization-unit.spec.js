@@ -112,9 +112,10 @@ test('sai định dạng bị từ chối theo validation backend', async ({ pag
 
 test('kiểm tra độ dài biên của tên và mã đơn vị', async ({ page }) => {
   const unit = validUnit(uniqueCode('ORG'));
+  const boundaryCode = uniqueCode('B20').padEnd(20, 'A').slice(0, 20);
   await page.goto('/#/organization-units/new');
 
-  await fillForm(page, unit, { unitName: 'a'.repeat(100), unitCode: 'A'.repeat(20) });
+  await fillForm(page, unit, { unitName: 'a'.repeat(100), unitCode: boundaryCode });
   await page.getByTestId('submit-button').click();
   await expect(page.getByTestId('success-message')).toBeVisible();
 

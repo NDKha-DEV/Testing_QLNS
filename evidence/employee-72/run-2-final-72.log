@@ -1,0 +1,631 @@
+
+> testing-qlns@1.0.0 test:employee
+> node e2e/cleanup.js && playwright test e2e/employee-72.spec.js
+
+
+Running 72 tests using 1 worker
+
+  Γ£ô   1 e2e\employee-72.spec.js:18:3 ΓÇ║ TC01 - ß║ónh ch├ón dung - R1 (1.7s)
+  Γ£ô   2 e2e\employee-72.spec.js:18:3 ΓÇ║ TC02 - ß║ónh ch├ón dung - R2 (1.9s)
+  Γ£ô   3 e2e\employee-72.spec.js:18:3 ΓÇ║ TC03 - ß║ónh ch├ón dung - R2 (1.8s)
+  Γ£ô   4 e2e\employee-72.spec.js:18:3 ΓÇ║ TC04 - ß║ónh ch├ón dung - R2 (2.1s)
+  Γ£ÿ   5 e2e\employee-72.spec.js:18:3 ΓÇ║ TC05 - ß║ónh ch├ón dung - R3 (1.3s)
+  Γ£ô   6 e2e\employee-72.spec.js:18:3 ΓÇ║ TC06 - ß║ónh ch├ón dung - R3 (1.9s)
+  Γ£ô   7 e2e\employee-72.spec.js:18:3 ΓÇ║ TC07 - ß║ónh ch├ón dung - R4 (1.3s)
+  Γ£ÿ   8 e2e\employee-72.spec.js:18:3 ΓÇ║ TC08 - ß║ónh ch├ón dung - R5 (1.9s)
+  Γ£ô   9 e2e\employee-72.spec.js:18:3 ΓÇ║ TC09 - Hß╗ì t├¬n - Hß╗úp lß╗ç (RB 1, 2) (2.1s)
+  Γ£ô  10 e2e\employee-72.spec.js:18:3 ΓÇ║ TC10 - Hß╗ì t├¬n - Kh├┤ng hß╗úp lß╗ç (RB 1) (897ms)
+  Γ£ô  11 e2e\employee-72.spec.js:18:3 ΓÇ║ TC11 - Hß╗ì t├¬n - Kh├┤ng hß╗úp lß╗ç (RB 1, 2) (834ms)
+  Γ£ô  12 e2e\employee-72.spec.js:18:3 ΓÇ║ TC12 - Hß╗ì t├¬n - Kh├┤ng hß╗úp lß╗ç (RB 2) (727ms)
+  Γ£ô  13 e2e\employee-72.spec.js:18:3 ΓÇ║ TC13 - Giß╗¢i t├¡nh - Hß╗úp lß╗ç (RB 1, 2) (1.3s)
+  Γ£ô  14 e2e\employee-72.spec.js:18:3 ΓÇ║ TC14 - Giß╗¢i t├¡nh - Kh├┤ng hß╗úp lß╗ç (RB 1) (980ms)
+  Γ£ô  15 e2e\employee-72.spec.js:18:3 ΓÇ║ TC15 - Giß╗¢i t├¡nh - Kh├┤ng hß╗úp lß╗ç (RB 2) [API] (184ms)
+  Γ£ÿ  16 e2e\employee-72.spec.js:18:3 ΓÇ║ TC16 - Giß╗¢i t├¡nh - Kh├┤ng hß╗úp lß╗ç (RB 2) [API] (253ms)
+  Γ£ô  17 e2e\employee-72.spec.js:18:3 ΓÇ║ TC17 - Ng├áy sinh - R1 (883ms)
+  Γ£ô  18 e2e\employee-72.spec.js:18:3 ΓÇ║ TC18 - Ng├áy sinh - R2 (930ms)
+  Γ£ô  19 e2e\employee-72.spec.js:18:3 ΓÇ║ TC19 - Ng├áy sinh - R2 (1.1s)
+  Γ£ÿ  20 e2e\employee-72.spec.js:18:3 ΓÇ║ TC20 - Ng├áy sinh - R3 (6.0s)
+  Γ£ô  21 e2e\employee-72.spec.js:18:3 ΓÇ║ TC21 - Ng├áy sinh - R4 (1.3s)
+  Γ£ÿ  22 e2e\employee-72.spec.js:18:3 ΓÇ║ TC22 - Ng├áy sinh - R4 (1.2s)
+  Γ£ô  23 e2e\employee-72.spec.js:18:3 ΓÇ║ TC23 - Qu├¬ qu├ín - Hß╗úp lß╗ç (RB 1, 2) (1.3s)
+  Γ£ô  24 e2e\employee-72.spec.js:18:3 ΓÇ║ TC24 - Qu├¬ qu├ín - Kh├┤ng hß╗úp lß╗ç (RB 1) (731ms)
+  Γ£ô  25 e2e\employee-72.spec.js:18:3 ΓÇ║ TC25 - Qu├¬ qu├ín - Kh├┤ng hß╗úp lß╗ç (RB 1) (857ms)
+  Γ£ÿ  26 e2e\employee-72.spec.js:18:3 ΓÇ║ TC26 - Qu├¬ qu├ín - Kh├┤ng hß╗úp lß╗ç (RB 2) (5.8s)
+  Γ£ô  27 e2e\employee-72.spec.js:18:3 ΓÇ║ TC27 - Email - R1 (1.2s)
+  Γ£ô  28 e2e\employee-72.spec.js:18:3 ΓÇ║ TC28 - Email - R2 (1.0s)
+  Γ£ô  29 e2e\employee-72.spec.js:18:3 ΓÇ║ TC29 - Email - R3 (944ms)
+  Γ£ô  30 e2e\employee-72.spec.js:18:3 ΓÇ║ TC30 - Email - R4 (884ms)
+  Γ£ô  31 e2e\employee-72.spec.js:18:3 ΓÇ║ TC31 - Sß╗æ ─æiß╗çn thoß║íi - R1 (1.0s)
+  Γ£ô  32 e2e\employee-72.spec.js:18:3 ΓÇ║ TC32 - Sß╗æ ─æiß╗çn thoß║íi - R2 (1.2s)
+  Γ£ô  33 e2e\employee-72.spec.js:18:3 ΓÇ║ TC33 - Sß╗æ ─æiß╗çn thoß║íi - R3 (899ms)
+  Γ£ô  34 e2e\employee-72.spec.js:18:3 ΓÇ║ TC34 - Sß╗æ ─æiß╗çn thoß║íi - R4 (951ms)
+  Γ£ô  35 e2e\employee-72.spec.js:18:3 ΓÇ║ TC35 - Sß╗æ ─æiß╗çn thoß║íi - R4 (935ms)
+  Γ£ô  36 e2e\employee-72.spec.js:18:3 ΓÇ║ TC36 - Sß╗æ ─æiß╗çn thoß║íi - R4 (1.4s)
+  Γ£ô  37 e2e\employee-72.spec.js:18:3 ΓÇ║ TC37 - ─Éß╗ïa chß╗ë - Hß╗úp lß╗ç (RB 1, 2) (1.3s)
+  Γ£ô  38 e2e\employee-72.spec.js:18:3 ΓÇ║ TC38 - ─Éß╗ïa chß╗ë - Kh├┤ng hß╗úp lß╗ç (RB 1) (1.1s)
+  Γ£ô  39 e2e\employee-72.spec.js:18:3 ΓÇ║ TC39 - ─Éß╗ïa chß╗ë - Kh├┤ng hß╗úp lß╗ç (RB 1) (1.2s)
+  Γ£ÿ  40 e2e\employee-72.spec.js:18:3 ΓÇ║ TC40 - ─Éß╗ïa chß╗ë - Kh├┤ng hß╗úp lß╗ç (RB 2) (6.3s)
+  Γ£ô  41 e2e\employee-72.spec.js:18:3 ΓÇ║ TC41 - CCCD - R1 (997ms)
+  Γ£ô  42 e2e\employee-72.spec.js:18:3 ΓÇ║ TC42 - CCCD - R2 (1.4s)
+  Γ£ô  43 e2e\employee-72.spec.js:18:3 ΓÇ║ TC43 - CCCD - R3 (900ms)
+  Γ£ô  44 e2e\employee-72.spec.js:18:3 ΓÇ║ TC44 - CCCD - R6 (873ms)
+  Γ£ô  45 e2e\employee-72.spec.js:18:3 ΓÇ║ TC45 - CCCD - R6 (869ms)
+  Γ£ô  46 e2e\employee-72.spec.js:18:3 ΓÇ║ TC46 - CCCD - R6 (744ms)
+  Γ£ÿ  47 e2e\employee-72.spec.js:18:3 ΓÇ║ TC47 - CCCD - R8 (842ms)
+  Γ£ô  48 e2e\employee-72.spec.js:18:3 ΓÇ║ TC48 - T├¬n n╞íi c├┤ng t├íc - Hß╗úp lß╗ç (RB 1, 2) (1.8s)
+  Γ£ô  49 e2e\employee-72.spec.js:18:3 ΓÇ║ TC49 - T├¬n n╞íi c├┤ng t├íc - Kh├┤ng hß╗úp lß╗ç (RB 1, 2) (821ms)
+  Γ£ô  50 e2e\employee-72.spec.js:18:3 ΓÇ║ TC50 - T├¬n n╞íi c├┤ng t├íc - Kh├┤ng hß╗úp lß╗ç (RB 2) (979ms)
+  Γ£ô  51 e2e\employee-72.spec.js:18:3 ΓÇ║ TC51 - Tß╗½ ng├áy ΓÇô ─Éß║┐n ng├áy - R1 (1.5s)
+  Γ£ô  52 e2e\employee-72.spec.js:18:3 ΓÇ║ TC52 - Tß╗½ ng├áy ΓÇô ─Éß║┐n ng├áy - R1 (1.4s)
+  Γ£ÿ  53 e2e\employee-72.spec.js:18:3 ΓÇ║ TC53 - Tß╗½ ng├áy ΓÇô ─Éß║┐n ng├áy - R1 (6.2s)
+  Γ£ÿ  54 e2e\employee-72.spec.js:18:3 ΓÇ║ TC54 - Tß╗½ ng├áy ΓÇô ─Éß║┐n ng├áy - R2 (1.6s)
+  Γ£ô  55 e2e\employee-72.spec.js:18:3 ΓÇ║ TC55 - Tß╗½ ng├áy ΓÇô ─Éß║┐n ng├áy - R3 (1.3s)
+  Γ£ÿ  56 e2e\employee-72.spec.js:18:3 ΓÇ║ TC56 - Tß╗½ ng├áy ΓÇô ─Éß║┐n ng├áy - R4 (1.2s)
+  Γ£ô  57 e2e\employee-72.spec.js:18:3 ΓÇ║ TC57 - T├¬n bß║▒ng cß║Ñp - Hß╗úp lß╗ç (RB 1, 2) (1.6s)
+  Γ£ô  58 e2e\employee-72.spec.js:18:3 ΓÇ║ TC58 - T├¬n bß║▒ng cß║Ñp - Kh├┤ng hß╗úp lß╗ç (RB 1) (945ms)
+  Γ£ô  59 e2e\employee-72.spec.js:18:3 ΓÇ║ TC59 - T├¬n bß║▒ng cß║Ñp - Kh├┤ng hß╗úp lß╗ç (RB 1) (895ms)
+  Γ£ô  60 e2e\employee-72.spec.js:18:3 ΓÇ║ TC60 - T├¬n bß║▒ng cß║Ñp - Kh├┤ng hß╗úp lß╗ç (RB 2) (1.2s)
+  Γ£ô  61 e2e\employee-72.spec.js:18:3 ΓÇ║ TC61 - N╞íi cß║Ñp - Hß╗úp lß╗ç (RB 1, 2, 3) (1.2s)
+  Γ£ô  62 e2e\employee-72.spec.js:18:3 ΓÇ║ TC62 - N╞íi cß║Ñp - Kh├┤ng hß╗úp lß╗ç (RB 1, 2) (803ms)
+  Γ£ô  63 e2e\employee-72.spec.js:18:3 ΓÇ║ TC63 - N╞íi cß║Ñp - Kh├┤ng hß╗úp lß╗ç (RB 2) (833ms)
+  Γ£ô  64 e2e\employee-72.spec.js:18:3 ΓÇ║ TC64 - N╞íi cß║Ñp - Kh├┤ng hß╗úp lß╗ç (RB 3) (659ms)
+  Γ£ÿ  65 e2e\employee-72.spec.js:18:3 ΓÇ║ TC65 - File bß║▒ng cß║Ñp - R1 (6.0s)
+  Γ£ô  66 e2e\employee-72.spec.js:18:3 ΓÇ║ TC66 - File bß║▒ng cß║Ñp - R2 (1.6s)
+  Γ£ô  67 e2e\employee-72.spec.js:18:3 ΓÇ║ TC67 - File bß║▒ng cß║Ñp - R2 (1.5s)
+  Γ£ô  68 e2e\employee-72.spec.js:18:3 ΓÇ║ TC68 - File bß║▒ng cß║Ñp - R2 (2.8s)
+  Γ£ÿ  69 e2e\employee-72.spec.js:18:3 ΓÇ║ TC69 - File bß║▒ng cß║Ñp - R3 (1.2s)
+  Γ£ô  70 e2e\employee-72.spec.js:18:3 ΓÇ║ TC70 - File bß║▒ng cß║Ñp - R3 (2.9s)
+  Γ£ô  71 e2e\employee-72.spec.js:18:3 ΓÇ║ TC71 - File bß║▒ng cß║Ñp - R4 (1.2s)
+  Γ£ÿ  72 e2e\employee-72.spec.js:18:3 ΓÇ║ TC72 - File bß║▒ng cß║Ñp - R5 (2.6s)
+
+
+  1) e2e\employee-72.spec.js:18:3 ΓÇ║ TC05 - ß║ónh ch├ón dung - R3 ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+    Error: TC05 - ß║ónh ch├ón dung | Expected: Kh├┤ng hß╗úp lß╗ç ΓÇö B├ío lß╗ùi dung l╞░ß╗úng file kh├┤ng hß╗úp lß╗ç / file rß╗ùng | Aspect: emptyFile | Actual: "─Éß╗ïnh dß║íng ß║únh kh├┤ng hß╗úp lß╗ç. Chß╗ë chß║Ñp nhß║¡n PNG, JPG hoß║╖c JPEG."
+
+    expect(received).toMatch(expected)
+
+    Expected pattern: /file rß╗ùng|dung l╞░ß╗úng (?:file|ß║únh) kh├┤ng hß╗úp lß╗ç/i
+    Received string:  "─Éß╗ïnh dß║íng ß║únh kh├┤ng hß╗úp lß╗ç. Chß╗ë chß║Ñp nhß║¡n PNG, JPG hoß║╖c JPEG."
+
+       at helpers\employee.helper.js:96
+
+      94 |       text,
+      95 |       `${label} | Expected: ${expected.message} | Aspect: ${aspect} | Actual: "${text}"`
+    > 96 |     ).toMatch(pattern);
+         |       ^
+      97 |   }
+      98 | }
+      99 |
+        at expectAspectMessages (E:\Testing_QLNS\e2e\helpers\employee.helper.js:96:7)
+        at submitAndExpectValidationError (E:\Testing_QLNS\e2e\helpers\employee.helper.js:141:3)
+        at E:\Testing_QLNS\e2e\employee-72.spec.js:42:5
+
+    attachment #1: screenshot (image/png) ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    test-results\employee-72-TC05---ß║ónh-ch├ón-dung---R3\test-failed-1.png
+    ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+    Error Context: test-results\employee-72-TC05---ß║ónh-ch├ón-dung---R3\error-context.md
+
+    attachment #3: trace (application/zip) ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    test-results\employee-72-TC05---ß║ónh-ch├ón-dung---R3\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\employee-72-TC05---ß║ónh-ch├ón-dung---R3\trace.zip
+
+    ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+  2) e2e\employee-72.spec.js:18:3 ΓÇ║ TC08 - ß║ónh ch├ón dung - R5 ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+    Error: TC08 - ß║ónh ch├ón dung | Expected: Kh├┤ng hß╗úp lß╗ç ΓÇö B├ío lß╗ùi sai ─æß╗ïnh dß║íng file v├á dung l╞░ß╗úng file kh├┤ng hß╗úp lß╗ç | Aspect: fileSizeImage | Actual: "─Éß╗ïnh dß║íng ß║únh kh├┤ng hß╗úp lß╗ç. Chß╗ë chß║Ñp nhß║¡n PNG, JPG hoß║╖c JPEG."
+
+    expect(received).toMatch(expected)
+
+    Expected pattern: /nhß╗Å h╞ín 5MB/i
+    Received string:  "─Éß╗ïnh dß║íng ß║únh kh├┤ng hß╗úp lß╗ç. Chß╗ë chß║Ñp nhß║¡n PNG, JPG hoß║╖c JPEG."
+
+       at helpers\employee.helper.js:96
+
+      94 |       text,
+      95 |       `${label} | Expected: ${expected.message} | Aspect: ${aspect} | Actual: "${text}"`
+    > 96 |     ).toMatch(pattern);
+         |       ^
+      97 |   }
+      98 | }
+      99 |
+        at expectAspectMessages (E:\Testing_QLNS\e2e\helpers\employee.helper.js:96:7)
+        at submitAndExpectValidationError (E:\Testing_QLNS\e2e\helpers\employee.helper.js:141:3)
+        at E:\Testing_QLNS\e2e\employee-72.spec.js:42:5
+
+    attachment #1: screenshot (image/png) ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    test-results\employee-72-TC08---ß║ónh-ch├ón-dung---R5\test-failed-1.png
+    ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+    Error Context: test-results\employee-72-TC08---ß║ónh-ch├ón-dung---R5\error-context.md
+
+    attachment #3: trace (application/zip) ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    test-results\employee-72-TC08---ß║ónh-ch├ón-dung---R5\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\employee-72-TC08---ß║ónh-ch├ón-dung---R5\trace.zip
+
+    ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+  3) e2e\employee-72.spec.js:18:3 ΓÇ║ TC16 - Giß╗¢i t├¡nh - Kh├┤ng hß╗úp lß╗ç (RB 2) [API] ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+    Error: TC16 - Giß╗¢i t├¡nh | Expected: Kh├┤ng hß╗úp lß╗ç ΓÇö B├ío lß╗ùi chß╗ë ─æ╞░ß╗úc chß╗ìn 1 gi├í trß╗ï | Aspect: genderSingle | Actual: "Gi├í trß╗ï giß╗¢i t├¡nh kh├┤ng hß╗úp lß╗ç. | Gi├í trß╗ï giß╗¢i t├¡nh kh├┤ng hß╗úp lß╗ç."
+
+    expect(received).toMatch(expected)
+
+    Expected pattern: /chß╗ë ─æ╞░ß╗úc chß╗ìn (?:1|mß╗Öt) gi├í trß╗ï/i
+    Received string:  "Gi├í trß╗ï giß╗¢i t├¡nh kh├┤ng hß╗úp lß╗ç. | Gi├í trß╗ï giß╗¢i t├¡nh kh├┤ng hß╗úp lß╗ç."
+
+       at helpers\employee.helper.js:96
+
+      94 |       text,
+      95 |       `${label} | Expected: ${expected.message} | Aspect: ${aspect} | Actual: "${text}"`
+    > 96 |     ).toMatch(pattern);
+         |       ^
+      97 |   }
+      98 | }
+      99 |
+        at expectAspectMessages (E:\Testing_QLNS\e2e\helpers\employee.helper.js:96:7)
+        at expectApiValidationError (E:\Testing_QLNS\e2e\helpers\employee.helper.js:249:3)
+        at E:\Testing_QLNS\e2e\employee-72.spec.js:28:7
+
+    attachment #1: screenshot (image/png) ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    test-results\employee-72-TC16---Giß╗¢i-t├¡nh---Kh├┤ng-hß╗úp-lß╗ç-RB-2-API-\test-failed-1.png
+    ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+    Error Context: test-results\employee-72-TC16---Giß╗¢i-t├¡nh---Kh├┤ng-hß╗úp-lß╗ç-RB-2-API-\error-context.md
+
+    attachment #3: trace (application/zip) ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    test-results\employee-72-TC16---Giß╗¢i-t├¡nh---Kh├┤ng-hß╗úp-lß╗ç-RB-2-API-\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\employee-72-TC16---Giß╗¢i-t├¡nh---Kh├┤ng-hß╗úp-lß╗ç-RB-2-API-\trace.zip
+
+    ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+  4) e2e\employee-72.spec.js:18:3 ΓÇ║ TC20 - Ng├áy sinh - R3 ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator:  getByTestId('validation-error')
+    Expected: visible
+    Received: hidden
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toBeVisible" getByTestId('validation-error') with timeout 5000ms
+      - waiting for getByTestId('validation-error')
+        14 ├ù locator resolved to <div class="alert error hidden" data-testid="validation-error"></div>
+           - unexpected value "hidden"
+
+
+       at helpers\employee.helper.js:139
+
+      137 | async function submitAndExpectValidationError(page, testCase) {
+      138 |   await page.getByTestId('submit-button').click();
+    > 139 |   await expect(page.getByTestId('validation-error')).toBeVisible();
+          |                                                      ^
+      140 |   const actualText = await page.getByTestId(errorTestId(testCase.expected.field)).textContent();
+      141 |   expectAspectMessages(actualText, testCase.expected, `${testCase.id} - ${testCase.variable}`);
+      142 |   await expect(page.getByTestId('api-error')).toBeHidden();
+        at submitAndExpectValidationError (E:\Testing_QLNS\e2e\helpers\employee.helper.js:139:54)
+        at E:\Testing_QLNS\e2e\employee-72.spec.js:42:5
+
+    attachment #1: screenshot (image/png) ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    test-results\employee-72-TC20---Ng├áy-sinh---R3\test-failed-1.png
+    ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+    Error Context: test-results\employee-72-TC20---Ng├áy-sinh---R3\error-context.md
+
+    attachment #3: trace (application/zip) ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    test-results\employee-72-TC20---Ng├áy-sinh---R3\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\employee-72-TC20---Ng├áy-sinh---R3\trace.zip
+
+    ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+  5) e2e\employee-72.spec.js:18:3 ΓÇ║ TC22 - Ng├áy sinh - R4 ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+    Error: TC22 - Ng├áy sinh | Expected: Kh├┤ng hß╗úp lß╗ç ΓÇö B├ío lß╗ùi ng├áy kh├┤ng hß╗úp lß╗ç | Aspect: invalidCalendarDate | Actual: "Ng├áy sinh kh├┤ng ─æ├║ng ─æß╗ïnh dß║íng DD/MM/YYYY."
+
+    expect(received).toMatch(expected)
+
+    Expected pattern: /ng├áy kh├┤ng hß╗úp lß╗ç|kh├┤ng tß╗ôn tß║íi tr├¬n lß╗ïch/i
+    Received string:  "Ng├áy sinh kh├┤ng ─æ├║ng ─æß╗ïnh dß║íng DD/MM/YYYY."
+
+       at helpers\employee.helper.js:96
+
+      94 |       text,
+      95 |       `${label} | Expected: ${expected.message} | Aspect: ${aspect} | Actual: "${text}"`
+    > 96 |     ).toMatch(pattern);
+         |       ^
+      97 |   }
+      98 | }
+      99 |
+        at expectAspectMessages (E:\Testing_QLNS\e2e\helpers\employee.helper.js:96:7)
+        at submitAndExpectValidationError (E:\Testing_QLNS\e2e\helpers\employee.helper.js:141:3)
+        at E:\Testing_QLNS\e2e\employee-72.spec.js:42:5
+
+    attachment #1: screenshot (image/png) ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    test-results\employee-72-TC22---Ng├áy-sinh---R4\test-failed-1.png
+    ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+    Error Context: test-results\employee-72-TC22---Ng├áy-sinh---R4\error-context.md
+
+    attachment #3: trace (application/zip) ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    test-results\employee-72-TC22---Ng├áy-sinh---R4\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\employee-72-TC22---Ng├áy-sinh---R4\trace.zip
+
+    ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+  6) e2e\employee-72.spec.js:18:3 ΓÇ║ TC26 - Qu├¬ qu├ín - Kh├┤ng hß╗úp lß╗ç (RB 2) ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator:  getByTestId('validation-error')
+    Expected: visible
+    Received: hidden
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toBeVisible" getByTestId('validation-error') with timeout 5000ms
+      - waiting for getByTestId('validation-error')
+        14 ├ù locator resolved to <div class="alert error hidden" data-testid="validation-error"></div>
+           - unexpected value "hidden"
+
+
+       at helpers\employee.helper.js:139
+
+      137 | async function submitAndExpectValidationError(page, testCase) {
+      138 |   await page.getByTestId('submit-button').click();
+    > 139 |   await expect(page.getByTestId('validation-error')).toBeVisible();
+          |                                                      ^
+      140 |   const actualText = await page.getByTestId(errorTestId(testCase.expected.field)).textContent();
+      141 |   expectAspectMessages(actualText, testCase.expected, `${testCase.id} - ${testCase.variable}`);
+      142 |   await expect(page.getByTestId('api-error')).toBeHidden();
+        at submitAndExpectValidationError (E:\Testing_QLNS\e2e\helpers\employee.helper.js:139:54)
+        at E:\Testing_QLNS\e2e\employee-72.spec.js:42:5
+
+    attachment #1: screenshot (image/png) ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    test-results\employee-72-TC26---Qu├¬-qu├ín---Kh├┤ng-hß╗úp-lß╗ç-RB-2-\test-failed-1.png
+    ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+    Error Context: test-results\employee-72-TC26---Qu├¬-qu├ín---Kh├┤ng-hß╗úp-lß╗ç-RB-2-\error-context.md
+
+    attachment #3: trace (application/zip) ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    test-results\employee-72-TC26---Qu├¬-qu├ín---Kh├┤ng-hß╗úp-lß╗ç-RB-2-\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\employee-72-TC26---Qu├¬-qu├ín---Kh├┤ng-hß╗úp-lß╗ç-RB-2-\trace.zip
+
+    ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+  7) e2e\employee-72.spec.js:18:3 ΓÇ║ TC40 - ─Éß╗ïa chß╗ë - Kh├┤ng hß╗úp lß╗ç (RB 2) ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator:  getByTestId('validation-error')
+    Expected: visible
+    Received: hidden
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toBeVisible" getByTestId('validation-error') with timeout 5000ms
+      - waiting for getByTestId('validation-error')
+        13 ├ù locator resolved to <div class="alert error hidden" data-testid="validation-error"></div>
+           - unexpected value "hidden"
+
+
+       at helpers\employee.helper.js:139
+
+      137 | async function submitAndExpectValidationError(page, testCase) {
+      138 |   await page.getByTestId('submit-button').click();
+    > 139 |   await expect(page.getByTestId('validation-error')).toBeVisible();
+          |                                                      ^
+      140 |   const actualText = await page.getByTestId(errorTestId(testCase.expected.field)).textContent();
+      141 |   expectAspectMessages(actualText, testCase.expected, `${testCase.id} - ${testCase.variable}`);
+      142 |   await expect(page.getByTestId('api-error')).toBeHidden();
+        at submitAndExpectValidationError (E:\Testing_QLNS\e2e\helpers\employee.helper.js:139:54)
+        at E:\Testing_QLNS\e2e\employee-72.spec.js:42:5
+
+    attachment #1: screenshot (image/png) ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    test-results\employee-72-TC40---─Éß╗ïa-chß╗ë---Kh├┤ng-hß╗úp-lß╗ç-RB-2-\test-failed-1.png
+    ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+    Error Context: test-results\employee-72-TC40---─Éß╗ïa-chß╗ë---Kh├┤ng-hß╗úp-lß╗ç-RB-2-\error-context.md
+
+    attachment #3: trace (application/zip) ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    test-results\employee-72-TC40---─Éß╗ïa-chß╗ë---Kh├┤ng-hß╗úp-lß╗ç-RB-2-\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\employee-72-TC40---─Éß╗ïa-chß╗ë---Kh├┤ng-hß╗úp-lß╗ç-RB-2-\trace.zip
+
+    ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+  8) e2e\employee-72.spec.js:18:3 ΓÇ║ TC47 - CCCD - R8 ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+    Error: TC47 - CCCD | Expected: Kh├┤ng hß╗úp lß╗ç ΓÇö B├ío lß╗ùi phß║úi gß╗ôm ─æ├║ng 12 chß╗» sß╗æ v├á kh├┤ng ─æ╞░ß╗úc chß╗⌐a khoß║úng trß║»ng | Aspect: nationalIdLength | Actual: "CCCD kh├┤ng ─æ╞░ß╗úc chß╗⌐a khoß║úng trß║»ng."
+
+    expect(received).toMatch(expected)
+
+    Expected pattern: /12 chß╗» sß╗æ/i
+    Received string:  "CCCD kh├┤ng ─æ╞░ß╗úc chß╗⌐a khoß║úng trß║»ng."
+
+       at helpers\employee.helper.js:96
+
+      94 |       text,
+      95 |       `${label} | Expected: ${expected.message} | Aspect: ${aspect} | Actual: "${text}"`
+    > 96 |     ).toMatch(pattern);
+         |       ^
+      97 |   }
+      98 | }
+      99 |
+        at expectAspectMessages (E:\Testing_QLNS\e2e\helpers\employee.helper.js:96:7)
+        at submitAndExpectValidationError (E:\Testing_QLNS\e2e\helpers\employee.helper.js:141:3)
+        at E:\Testing_QLNS\e2e\employee-72.spec.js:42:5
+
+    attachment #1: screenshot (image/png) ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    test-results\employee-72-TC47---CCCD---R8\test-failed-1.png
+    ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+    Error Context: test-results\employee-72-TC47---CCCD---R8\error-context.md
+
+    attachment #3: trace (application/zip) ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    test-results\employee-72-TC47---CCCD---R8\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\employee-72-TC47---CCCD---R8\trace.zip
+
+    ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+  9) e2e\employee-72.spec.js:18:3 ΓÇ║ TC53 - Tß╗½ ng├áy ΓÇô ─Éß║┐n ng├áy - R1 ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator:  getByTestId('success-message')
+    Expected: visible
+    Received: hidden
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toBeVisible" getByTestId('success-message') with timeout 5000ms
+      - waiting for getByTestId('success-message')
+        14 ├ù locator resolved to <div class="alert success hidden" data-testid="success-message"></div>
+           - unexpected value "hidden"
+
+
+       at helpers\employee.helper.js:149
+
+      147 | async function submitAndExpectSuccess(page) {
+      148 |   await page.getByTestId('submit-button').click();
+    > 149 |   await expect(page.getByTestId('success-message')).toBeVisible();
+          |                                                     ^
+      150 |   const code = await page.getByTestId('created-employee-code').textContent();
+      151 |   expect(code).toMatch(/^NS\d{6}$/);
+      152 |   await expect(page.getByTestId('api-error')).toBeHidden();
+        at submitAndExpectSuccess (E:\Testing_QLNS\e2e\helpers\employee.helper.js:149:53)
+        at E:\Testing_QLNS\e2e\employee-72.spec.js:36:7
+
+    attachment #1: screenshot (image/png) ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    test-results\employee-72-TC53---Tß╗½-ng├áy-ΓÇô-─Éß║┐n-ng├áy---R1\test-failed-1.png
+    ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+    Error Context: test-results\employee-72-TC53---Tß╗½-ng├áy-ΓÇô-─Éß║┐n-ng├áy---R1\error-context.md
+
+    attachment #3: trace (application/zip) ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    test-results\employee-72-TC53---Tß╗½-ng├áy-ΓÇô-─Éß║┐n-ng├áy---R1\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\employee-72-TC53---Tß╗½-ng├áy-ΓÇô-─Éß║┐n-ng├áy---R1\trace.zip
+
+    ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+  10) e2e\employee-72.spec.js:18:3 ΓÇ║ TC54 - Tß╗½ ng├áy ΓÇô ─Éß║┐n ng├áy - R2 ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+    Error: TC54 - Tß╗½ ng├áy ΓÇô ─Éß║┐n ng├áy | Expected: Kh├┤ng hß╗úp lß╗ç ΓÇö B├ío lß╗ùi Tß╗½ ng├áy phß║úi nhß╗Å h╞ín ng├áy hiß╗çn tß║íi | Aspect: workFromToday | Actual: ""
+
+    expect(received).toMatch(expected)
+
+    Expected pattern: /tß╗½ ng├áy phß║úi nhß╗Å h╞ín ng├áy hiß╗çn tß║íi/i
+    Received string:  ""
+
+       at helpers\employee.helper.js:96
+
+      94 |       text,
+      95 |       `${label} | Expected: ${expected.message} | Aspect: ${aspect} | Actual: "${text}"`
+    > 96 |     ).toMatch(pattern);
+         |       ^
+      97 |   }
+      98 | }
+      99 |
+        at expectAspectMessages (E:\Testing_QLNS\e2e\helpers\employee.helper.js:96:7)
+        at submitAndExpectValidationError (E:\Testing_QLNS\e2e\helpers\employee.helper.js:141:3)
+        at E:\Testing_QLNS\e2e\employee-72.spec.js:42:5
+
+    attachment #1: screenshot (image/png) ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    test-results\employee-72-TC54---Tß╗½-ng├áy-ΓÇô-─Éß║┐n-ng├áy---R2\test-failed-1.png
+    ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+    Error Context: test-results\employee-72-TC54---Tß╗½-ng├áy-ΓÇô-─Éß║┐n-ng├áy---R2\error-context.md
+
+    attachment #3: trace (application/zip) ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    test-results\employee-72-TC54---Tß╗½-ng├áy-ΓÇô-─Éß║┐n-ng├áy---R2\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\employee-72-TC54---Tß╗½-ng├áy-ΓÇô-─Éß║┐n-ng├áy---R2\trace.zip
+
+    ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+  11) e2e\employee-72.spec.js:18:3 ΓÇ║ TC56 - Tß╗½ ng├áy ΓÇô ─Éß║┐n ng├áy - R4 ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+    Error: TC56 - Tß╗½ ng├áy ΓÇô ─Éß║┐n ng├áy | Expected: Kh├┤ng hß╗úp lß╗ç ΓÇö B├ío lß╗ùi Tß╗½ ng├áy phß║úi nhß╗Å h╞ín hoß║╖c bß║▒ng ─Éß║┐n ng├áy v├á nhß╗Å h╞ín ng├áy hiß╗çn tß║íi | Aspect: workFromToday | Actual: "Tß╗½ ng├áy phß║úi nhß╗Å h╞ín hoß║╖c bß║▒ng ─Éß║┐n ng├áy."
+
+    expect(received).toMatch(expected)
+
+    Expected pattern: /tß╗½ ng├áy phß║úi nhß╗Å h╞ín ng├áy hiß╗çn tß║íi/i
+    Received string:  "Tß╗½ ng├áy phß║úi nhß╗Å h╞ín hoß║╖c bß║▒ng ─Éß║┐n ng├áy."
+
+       at helpers\employee.helper.js:96
+
+      94 |       text,
+      95 |       `${label} | Expected: ${expected.message} | Aspect: ${aspect} | Actual: "${text}"`
+    > 96 |     ).toMatch(pattern);
+         |       ^
+      97 |   }
+      98 | }
+      99 |
+        at expectAspectMessages (E:\Testing_QLNS\e2e\helpers\employee.helper.js:96:7)
+        at submitAndExpectValidationError (E:\Testing_QLNS\e2e\helpers\employee.helper.js:141:3)
+        at E:\Testing_QLNS\e2e\employee-72.spec.js:42:5
+
+    attachment #1: screenshot (image/png) ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    test-results\employee-72-TC56---Tß╗½-ng├áy-ΓÇô-─Éß║┐n-ng├áy---R4\test-failed-1.png
+    ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+    Error Context: test-results\employee-72-TC56---Tß╗½-ng├áy-ΓÇô-─Éß║┐n-ng├áy---R4\error-context.md
+
+    attachment #3: trace (application/zip) ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    test-results\employee-72-TC56---Tß╗½-ng├áy-ΓÇô-─Éß║┐n-ng├áy---R4\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\employee-72-TC56---Tß╗½-ng├áy-ΓÇô-─Éß║┐n-ng├áy---R4\trace.zip
+
+    ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+  12) e2e\employee-72.spec.js:18:3 ΓÇ║ TC65 - File bß║▒ng cß║Ñp - R1 ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator:  getByTestId('success-message')
+    Expected: visible
+    Received: hidden
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toBeVisible" getByTestId('success-message') with timeout 5000ms
+      - waiting for getByTestId('success-message')
+        14 ├ù locator resolved to <div class="alert success hidden" data-testid="success-message"></div>
+           - unexpected value "hidden"
+
+
+       at helpers\employee.helper.js:149
+
+      147 | async function submitAndExpectSuccess(page) {
+      148 |   await page.getByTestId('submit-button').click();
+    > 149 |   await expect(page.getByTestId('success-message')).toBeVisible();
+          |                                                     ^
+      150 |   const code = await page.getByTestId('created-employee-code').textContent();
+      151 |   expect(code).toMatch(/^NS\d{6}$/);
+      152 |   await expect(page.getByTestId('api-error')).toBeHidden();
+        at submitAndExpectSuccess (E:\Testing_QLNS\e2e\helpers\employee.helper.js:149:53)
+        at E:\Testing_QLNS\e2e\employee-72.spec.js:36:7
+
+    attachment #1: screenshot (image/png) ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    test-results\employee-72-TC65---File-bß║▒ng-cß║Ñp---R1\test-failed-1.png
+    ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+    Error Context: test-results\employee-72-TC65---File-bß║▒ng-cß║Ñp---R1\error-context.md
+
+    attachment #3: trace (application/zip) ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    test-results\employee-72-TC65---File-bß║▒ng-cß║Ñp---R1\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\employee-72-TC65---File-bß║▒ng-cß║Ñp---R1\trace.zip
+
+    ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+  13) e2e\employee-72.spec.js:18:3 ΓÇ║ TC69 - File bß║▒ng cß║Ñp - R3 ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+    Error: TC69 - File bß║▒ng cß║Ñp | Expected: Kh├┤ng hß╗úp lß╗ç ΓÇö B├ío lß╗ùi dung l╞░ß╗úng file kh├┤ng hß╗úp lß╗ç / file rß╗ùng | Aspect: emptyFile | Actual: "─Éß╗ïnh dß║íng file kh├┤ng hß╗úp lß╗ç. Chß╗ë chß║Ñp nhß║¡n PDF."
+
+    expect(received).toMatch(expected)
+
+    Expected pattern: /file rß╗ùng|dung l╞░ß╗úng (?:file|ß║únh) kh├┤ng hß╗úp lß╗ç/i
+    Received string:  "─Éß╗ïnh dß║íng file kh├┤ng hß╗úp lß╗ç. Chß╗ë chß║Ñp nhß║¡n PDF."
+
+       at helpers\employee.helper.js:96
+
+      94 |       text,
+      95 |       `${label} | Expected: ${expected.message} | Aspect: ${aspect} | Actual: "${text}"`
+    > 96 |     ).toMatch(pattern);
+         |       ^
+      97 |   }
+      98 | }
+      99 |
+        at expectAspectMessages (E:\Testing_QLNS\e2e\helpers\employee.helper.js:96:7)
+        at submitAndExpectValidationError (E:\Testing_QLNS\e2e\helpers\employee.helper.js:141:3)
+        at E:\Testing_QLNS\e2e\employee-72.spec.js:42:5
+
+    attachment #1: screenshot (image/png) ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    test-results\employee-72-TC69---File-bß║▒ng-cß║Ñp---R3\test-failed-1.png
+    ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+    Error Context: test-results\employee-72-TC69---File-bß║▒ng-cß║Ñp---R3\error-context.md
+
+    attachment #3: trace (application/zip) ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    test-results\employee-72-TC69---File-bß║▒ng-cß║Ñp---R3\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\employee-72-TC69---File-bß║▒ng-cß║Ñp---R3\trace.zip
+
+    ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+  14) e2e\employee-72.spec.js:18:3 ΓÇ║ TC72 - File bß║▒ng cß║Ñp - R5 ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+    Error: TC72 - File bß║▒ng cß║Ñp | Expected: Kh├┤ng hß╗úp lß╗ç ΓÇö B├ío lß╗ùi sai ─æß╗ïnh dß║íng file v├á dung l╞░ß╗úng file kh├┤ng hß╗úp lß╗ç | Aspect: fileSizeDoc | Actual: "─Éß╗ïnh dß║íng file kh├┤ng hß╗úp lß╗ç. Chß╗ë chß║Ñp nhß║¡n PDF."
+
+    expect(received).toMatch(expected)
+
+    Expected pattern: /nhß╗Å h╞ín 10MB/i
+    Received string:  "─Éß╗ïnh dß║íng file kh├┤ng hß╗úp lß╗ç. Chß╗ë chß║Ñp nhß║¡n PDF."
+
+       at helpers\employee.helper.js:96
+
+      94 |       text,
+      95 |       `${label} | Expected: ${expected.message} | Aspect: ${aspect} | Actual: "${text}"`
+    > 96 |     ).toMatch(pattern);
+         |       ^
+      97 |   }
+      98 | }
+      99 |
+        at expectAspectMessages (E:\Testing_QLNS\e2e\helpers\employee.helper.js:96:7)
+        at submitAndExpectValidationError (E:\Testing_QLNS\e2e\helpers\employee.helper.js:141:3)
+        at E:\Testing_QLNS\e2e\employee-72.spec.js:42:5
+
+    attachment #1: screenshot (image/png) ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    test-results\employee-72-TC72---File-bß║▒ng-cß║Ñp---R5\test-failed-1.png
+    ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+    Error Context: test-results\employee-72-TC72---File-bß║▒ng-cß║Ñp---R5\error-context.md
+
+    attachment #3: trace (application/zip) ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    test-results\employee-72-TC72---File-bß║▒ng-cß║Ñp---R5\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\employee-72-TC72---File-bß║▒ng-cß║Ñp---R5\trace.zip
+
+    ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+  14 failed
+    e2e\employee-72.spec.js:18:3 ΓÇ║ TC05 - ß║ónh ch├ón dung - R3 ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    e2e\employee-72.spec.js:18:3 ΓÇ║ TC08 - ß║ónh ch├ón dung - R5 ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    e2e\employee-72.spec.js:18:3 ΓÇ║ TC16 - Giß╗¢i t├¡nh - Kh├┤ng hß╗úp lß╗ç (RB 2) [API] ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    e2e\employee-72.spec.js:18:3 ΓÇ║ TC20 - Ng├áy sinh - R3 ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    e2e\employee-72.spec.js:18:3 ΓÇ║ TC22 - Ng├áy sinh - R4 ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    e2e\employee-72.spec.js:18:3 ΓÇ║ TC26 - Qu├¬ qu├ín - Kh├┤ng hß╗úp lß╗ç (RB 2) ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    e2e\employee-72.spec.js:18:3 ΓÇ║ TC40 - ─Éß╗ïa chß╗ë - Kh├┤ng hß╗úp lß╗ç (RB 2) ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    e2e\employee-72.spec.js:18:3 ΓÇ║ TC47 - CCCD - R8 ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    e2e\employee-72.spec.js:18:3 ΓÇ║ TC53 - Tß╗½ ng├áy ΓÇô ─Éß║┐n ng├áy - R1 ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    e2e\employee-72.spec.js:18:3 ΓÇ║ TC54 - Tß╗½ ng├áy ΓÇô ─Éß║┐n ng├áy - R2 ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    e2e\employee-72.spec.js:18:3 ΓÇ║ TC56 - Tß╗½ ng├áy ΓÇô ─Éß║┐n ng├áy - R4 ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    e2e\employee-72.spec.js:18:3 ΓÇ║ TC65 - File bß║▒ng cß║Ñp - R1 ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    e2e\employee-72.spec.js:18:3 ΓÇ║ TC69 - File bß║▒ng cß║Ñp - R3 ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    e2e\employee-72.spec.js:18:3 ΓÇ║ TC72 - File bß║▒ng cß║Ñp - R5 ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+  58 passed (2.2m)

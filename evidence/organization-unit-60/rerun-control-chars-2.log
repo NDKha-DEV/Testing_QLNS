@@ -1,0 +1,44 @@
+
+Running 1 test using 1 worker
+
+  Γ£ÿ  1 e2e\organization-unit-prototype.spec.js:23:3 ΓÇ║ TC11 - 100 dß║Ñu c├ích k├¿m k├╜ tß╗▒ tab (2.9s)
+
+
+  1) e2e\organization-unit-prototype.spec.js:23:3 ΓÇ║ TC11 - 100 dß║Ñu c├ích k├¿m k├╜ tß╗▒ tab ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+    Error: TC11 - 100 dß║Ñu c├ích k├¿m k├╜ tß╗▒ tab | Expected: Kh├┤ng hß╗úp lß╗ç ΓÇö B├ío lß╗ùi chß╗ë chß╗⌐a khoß║úng trß║»ng, v╞░ß╗út qu├í 100 k├╜ tß╗▒ v├á chß╗⌐a k├╜ tß╗▒ ─æiß╗üu khiß╗ân | Aspect: whitespace | Actual: "Vui l├▓ng nhß║¡p t├¬n ─æ╞ín vß╗ï | Vui l├▓ng nhß║¡p t├¬n ─æ╞ín vß╗ï"
+
+    expect(received).toMatch(expected)
+
+    Expected pattern: /chß╗ë (?:chß╗⌐a|gß╗ôm) khoß║úng trß║»ng|kh├┤ng ─æ╞░ß╗úc chß╗ë chß╗⌐a khoß║úng trß║»ng/i
+    Received string:  "Vui l├▓ng nhß║¡p t├¬n ─æ╞ín vß╗ï | Vui l├▓ng nhß║¡p t├¬n ─æ╞ín vß╗ï"
+
+       at helpers\organization-unit.helper.js:69
+
+      67 |       text,
+      68 |       `${label} | Expected: ${expected.message} | Aspect: ${aspect} | Actual: "${text}"`
+    > 69 |     ).toMatch(pattern);
+         |       ^
+      70 |   }
+      71 | }
+      72 |
+        at expectAspectMessages (E:\Testing_QLNS\e2e\helpers\organization-unit.helper.js:69:7)
+        at expectApiValidationError (E:\Testing_QLNS\e2e\helpers\organization-unit.helper.js:116:3)
+        at E:\Testing_QLNS\e2e\organization-unit-prototype.spec.js:39:7
+
+    attachment #1: screenshot (image/png) ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    test-results\organization-unit-prototyp-676a4--100-dß║Ñu-c├ích-k├¿m-k├╜-tß╗▒-tab\test-failed-1.png
+    ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+    Error Context: test-results\organization-unit-prototyp-676a4--100-dß║Ñu-c├ích-k├¿m-k├╜-tß╗▒-tab\error-context.md
+
+    attachment #3: trace (application/zip) ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    test-results\organization-unit-prototyp-676a4--100-dß║Ñu-c├ích-k├¿m-k├╜-tß╗▒-tab\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\organization-unit-prototyp-676a4--100-dß║Ñu-c├ích-k├¿m-k├╜-tß╗▒-tab\trace.zip
+
+    ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+  1 failed
+    e2e\organization-unit-prototype.spec.js:23:3 ΓÇ║ TC11 - 100 dß║Ñu c├ích k├¿m k├╜ tß╗▒ tab ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
